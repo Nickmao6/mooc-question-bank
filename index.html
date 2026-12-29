@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>超星题库查询 · 军事理论 &amp; 国家安全教育</title>
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: "Microsoft YaHei", system-ui, sans-serif; background: #f4f6f9; margin: 0; color: #1f2937; }
+  header { background: #1d4ed8; color: #fff; padding: 14px 20px; font-weight: 600; }
+  .wrap { max-width: 960px; margin: 18px auto; padding: 0 14px; }
+  .card { background: #fff; border-radius: 10px; padding: 16px; box-shadow: 0 1px 4px rgba(0,0,0,.06); margin-bottom: 14px; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+  select, input, textarea { border: 1px solid #d1d5db; border-radius: 6px; padding: 8px 10px; font-size: 14px; font-family: inherit; }
+  input[type=text] { flex: 1; min-width: 200px; }
+  button { background: #1d4ed8; color: #fff; border: 0; border-radius: 6px; padding: 8px 16px; cursor: pointer; font-size: 14px; }
+  button.sec { background: #6b7280; }
+  textarea { width: 100%; min-height: 64px; resize: vertical; }
+  .res { border-left: 4px solid #d1d5db; background: #fff; padding: 12px 14px; border-radius: 8px; margin-bottom: 10px; box-shadow: 0 1px 3px rgba(0,0,0,.05); }
+  .res.verified { border-left-color: #16a34a; }
+  .tag { display: inline-block; font-size: 12px; padding: 2px 8px; border-radius: 12px; background: #e5e7eb; margin-right: 6px; }
+  .tag.ok { background: #dcfce7; color: #166534; }
+  .tag.warn { background: #fef3c7; color: #92400e; }
+  .ans { font-size: 17px; font-weight: 700; color: #1d4ed8; margin: 8px 0; }
+  .opts div { font-size: 13px; color: #4b5563; padding: 2px 0; }
+  .opts div.hit { color: #166534; font-weight: 600; }
+  .small { font-size: 12px; color: #6b7280; }
+</style>
+</head>
+<body>
+<header>超星题库查询 · 军事理论 &amp; 国家安全教育（支持选项乱序映射）</header>
+<div class="wrap">
+  <div class="card">
+    <div class="row">
+      <select id="course">
+        <option value="">全部课程</option>
+        <option value="军事理论" selected>军事理论</option>
+        <option value="国家安全教育">国家安全教育</option>
+      </select>
+      <input type="text" id="kw" placeholder="粘贴题干关键词，如：显露了信息化战争">
+      <button onclick="search()">查询</button>
+      <button class="sec" onclick="document.getElementById('fileInput').click()">离线导入题库 JSON</button>
+      <input type="file" id="fileInput" accept=".json" multiple style="display:none">
+    </div>
+    <details>
+      <summary style="cursor:pointer;color:#4b5563;font-size:13px">高级：开启“选项乱序自动换算”（粘贴你屏幕上的选项，工具算出该点的字母）</summary>
+      <div style="margin-top:8px">
+        <textarea id="opts" placeholder="可选：把当前题选项按顺序粘贴到这里（每行一个，可带 A. 前缀）。例：&#10;海湾战争&#10;阿富汗战争&#10;伊拉克战争&#10;科索沃战争"></textarea>
+        <label class="small"><input type="checkbox" id="useOpts" style="width:auto;min-width:0"> 用上面选项顺序换算答案字母</label>
+      </div>
+    </details>
+    <div class="small" id="status">加载中…</div>
+  </div>
+  <div id="results"></div>
+</div>
+<script>
+let BANKS = [];
+const norm = s => (s || '').replace(/[\s，。、（）()“”"‘’《》〈〉【】·．\.\,\:\;；？！\?\!—\-_/↗→\[\]]/g, '').toLowerCase();
+
+async function loadDefault() {
+  const files = ['data/military-theory.json', 'data/national-security-education.json'];
+  try {
+    for (const f of files) {
+      const r = await fetch(f);
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      const d = await r.json();
+      BANKS.push(d);
+    }
+    document.getElementById('status').textContent = `已加载 ${BANKS.reduce((a, b) => a + b.questions.length, 0)} 题。`;
+  } catch (e) {
+    document.getElementById('status').innerHTML = '浏览器本地直接打开 file:// 无法自动读取 JSON，请点击“离线导入题库 JSON”手动选择 data 下的两个 json 文件（或用 python -m http.server 启动）。';
+  }
+}
+document.getElementById('fileInput').addEventListener('change', async e => {
+  for (const f of e.target.files) {
+    const txt = await f.text();
+    const d = JSON.parse(txt);
+    if (d.questions) BANKS.push(d);
+    else if (Array.isArray(d)) BANKS.push({ course: f.name, questions: d });
+  }
+  document.getElementById('status').textContent = `已导入，共 ${BANKS.reduce((a, b) => a + b.questions.length, 0)} 题。`;
+  search();
+});
+document.getElementById('kw').addEventListener('keydown', e => { if (e.key === 'Enter') search(); });
+
+function mapOpts(q, rawOpts) {
+  const clean = rawOpts.map(s => s.replace(/^\s*([A-H])[\.、\s]\s*/, '').trim());
+  if (q.type === 'judge') {
+    const t = (q.answer_texts[0] === '对' || q.answer_texts[0] === '正确') ? '对' : '错';
+    const i = clean.findIndex(o => o.startsWith(t));
+    return i >= 0 ? [String.fromCharCode(65 + i), [clean[i]]] : ['?', q.answer_texts];
+  }
+  const letters = [], texts = [];
+  for (const a of q.answer_texts) {
+    let idx = clean.findIndex(o => norm(o) === norm(a));
+    if (idx < 0) idx = clean.findIndex(o => norm(o).includes(norm(a)) || norm(a).includes(norm(o)));
+    if (idx >= 0) { letters.push(String.fromCharCode(65 + idx)); texts.push(clean[idx]); }
+    else texts.push(a);
+  }
+  return [letters.join(''), texts];
+}
+
+function search() {
+  const kw = document.getElementById('kw').value.trim();
+  const course = document.getElementById('course').value;
+  const box = document.getElementById('results');
+  if (!kw || !BANKS.length) { box.innerHTML = '<div class="card">请输入关键词（并确保题库已加载）。</div>'; return; }
+  const nk = norm(kw);
+  const optsRaw = document.getElementById('opts').value.split('\n').map(s => s.trim()).filter(Boolean);
+  const useOpts = document.getElementById('useOpts').checked && optsRaw.length >= 2;
+  const results = [];
+  for (const b of BANKS) {
+    if (course && b.course !== course) continue;
+    for (const q of b.questions) {
+      const nq = norm(q.question);
+      if (nq.includes(nk) || nk.includes(nq)) {
+        const score = (nq === nk ? 3 : 0) + (q.verified ? 2 : 0);
+        results.push({ course: b.course, q, score });
+      }
+    }
+  }
+  results.sort((a, b) => b.score - a.score);
+  const top = results.slice(0, 30);
+  if (!top.length) { box.innerHTML = '<div class="card">没有找到匹配题目。换个短一点的关键词试试（去掉标点/括号）。</div>'; return; }
+  box.innerHTML = `<div class="small" style="margin-bottom:8px">共匹配 ${results.length} 条，显示前 ${top.length} 条</div>` + top.map(({ course, q }) => {
+    const tname = { single: '单选', multiple: '多选', judge: '判断', fill: '填空' }[q.type] || q.type;
+    let ansHtml = '';
+    if (useOpts) {
+      const [letters, texts] = mapOpts(q, optsRaw);
+      ansHtml = `<div class="ans">你当前页面选：${letters}（${texts.join(' / ')}）</div>`;
+    } else {
+      ansHtml = `<div class="ans">答案：${(q.answer || []).join('')}　${q.answer_texts.join(' / ')}</div>`;
+    }
+    const om = {};
+    (q.options || []).forEach((o, i) => om[String.fromCharCode(65 + i)] = o);
+    const hitLetters = new Set(q.answer || []);
+    const optsHtml = (q.options && q.options.length) ? `<div class="opts">` + q.options.map((o, i) => {
+      const L = String.fromCharCode(65 + i);
+      return `<div class="${hitLetters.has(L) ? 'hit' : ''}">${L}. ${o}</div>`;
+    }).join('') + `</div>` : '';
+    const alt = q.alternative_answers ? `<div class="small" style="color:#b45309">⚠ 其他来源分歧答案：${q.alternative_answers.map(a => a.answer_texts.join('/')).join('；')}</div>` : '';
+    return `<div class="res ${q.verified ? 'verified' : ''}">
+      <div><span class="tag ${q.verified ? 'ok' : ''}">${q.verified ? '实测验证' : '题库参考'}</span><span class="tag">${course} · ${tname}</span></div>
+      <div style="margin:6px 0;font-weight:500">${q.question}</div>
+      ${optsHtml}${ansHtml}${alt}
+      ${q.explanation ? `<div class="small">${q.explanation.slice(0, 200)}</div>` : ''}
+      <div class="small">来源：${(q.sources || []).join('、')}</div>
+    </div>`;
+  }).join('');
+}
+loadDefault();
+</script>
+</body>
+</html>

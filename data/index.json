@@ -1,0 +1,28 @@
+{
+  "name": "mooc-question-bank",
+  "courses": {
+    "军事理论": {
+      "file": "military-theory.json",
+      "total": 1695,
+      "by_type": {
+        "single": 654,
+        "multiple": 490,
+        "judge": 551
+      },
+      "verified": 85,
+      "has_alternative_answer": 10
+    },
+    "国家安全教育": {
+      "file": "national-security-education.json",
+      "total": 2293,
+      "by_type": {
+        "single": 962,
+        "multiple": 641,
+        "judge": 485,
+        "fill": 205
+      },
+      "verified": 83,
+      "has_alternative_answer": 16
+    }
+  }
+}
