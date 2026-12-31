@@ -23,6 +23,18 @@
       },
       "verified": 83,
       "has_alternative_answer": 16
+    },
+    "大学体育": {
+      "file": "physical-education.json",
+      "total": 50,
+      "by_type": {
+        "single": 20,
+        "multiple": 10,
+        "fill": 10,
+        "judge": 10
+      },
+      "verified": 0,
+      "has_alternative_answer": 0
     }
   }
 }

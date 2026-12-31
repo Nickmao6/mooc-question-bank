@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>超星题库查询 · 军事理论 &amp; 国家安全教育</title>
+<title>超星题库查询 · 军事理论 / 国家安全教育 / 大学体育</title>
 <style>
   * { box-sizing: border-box; }
   body { font-family: "Microsoft YaHei", system-ui, sans-serif; background: #f4f6f9; margin: 0; color: #1f2937; }
@@ -28,7 +28,7 @@
 </style>
 </head>
 <body>
-<header>超星题库查询 · 军事理论 &amp; 国家安全教育（支持选项乱序映射）</header>
+<header>超星题库查询 · 军事理论 / 国家安全教育 / 大学体育（支持选项乱序映射）</header>
 <div class="wrap">
   <div class="card">
     <div class="row">
@@ -36,6 +36,7 @@
         <option value="">全部课程</option>
         <option value="军事理论" selected>军事理论</option>
         <option value="国家安全教育">国家安全教育</option>
+        <option value="大学体育">大学体育</option>
       </select>
       <input type="text" id="kw" placeholder="粘贴题干关键词，如：显露了信息化战争">
       <button onclick="search()">查询</button>
@@ -58,7 +59,7 @@ let BANKS = [];
 const norm = s => (s || '').replace(/[\s，。、（）()“”"‘’《》〈〉【】·．\.\,\:\;；？！\?\!—\-_/↗→\[\]]/g, '').toLowerCase();
 
 async function loadDefault() {
-  const files = ['data/military-theory.json', 'data/national-security-education.json'];
+  const files = ['data/military-theory.json', 'data/national-security-education.json', 'data/physical-education.json'];
   try {
     for (const f of files) {
       const r = await fetch(f);

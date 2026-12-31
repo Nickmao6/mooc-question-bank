@@ -1,0 +1,1024 @@
+{
+  "course": "大学体育",
+  "count": 50,
+  "verified_count": 0,
+  "note": "来自超星《大学体育1》网课考试（2026-2027第一学期，50题100分）作答存档；选择题答案已从服务器回查确认保存，整套答案尚未交卷实测判分。",
+  "questions": [
+    {
+      "id": "ty-0001",
+      "type": "single",
+      "question": "长期坚持参与学校体育锻炼对体质的正向影响不包括下列哪项？",
+      "options": [
+        "改善身体成分比例",
+        "增强肌肉力量与骨骼密度",
+        "降低身体免疫力",
+        "提升心肺功能"
+      ],
+      "answer": [
+        "C"
+      ],
+      "answer_texts": [
+        "降低身体免疫力"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0002",
+      "type": "single",
+      "question": "世界卫生组织提出的健康概念是指什么？",
+      "options": [
+        "没有生理疾病",
+        "心理状态稳定，无情绪困扰",
+        "身体上、心理上和社会适应方面的完好状态，而不仅仅是没有疾病或虚弱",
+        "社会交往能力强"
+      ],
+      "answer": [
+        "C"
+      ],
+      "answer_texts": [
+        "身体上、心理上和社会适应方面的完好状态，而不仅仅是没有疾病或虚弱"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0003",
+      "type": "single",
+      "question": "学校健康教育最核心的目的是？",
+      "options": [
+        "提高学生的体育考试成绩",
+        "保证学生在校期间不生病",
+        "组织各类体育竞赛活动",
+        "引导学生树立健康意识，养成健康行为和生活方式，提升健康素养"
+      ],
+      "answer": [
+        "D"
+      ],
+      "answer_texts": [
+        "引导学生树立健康意识，养成健康行为和生活方式，提升健康素养"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0004",
+      "type": "single",
+      "question": "十二式简化太极拳“如封似闭”定势时，两掌按出的方向是（ ）。",
+      "options": [
+        "向下",
+        "向前",
+        "向上",
+        "向侧"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "向前"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0005",
+      "type": "single",
+      "question": "下列哪一项不属于世界卫生组织提出的衡量健康的标准？",
+      "options": [
+        "处事乐观、态度积极",
+        "考试成绩达到优秀水平",
+        "头发有光泽、无头屑",
+        "肌肉、皮肤富有弹性"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "考试成绩达到优秀水平"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0006",
+      "type": "single",
+      "question": "十二式简化太极拳“野马分鬃”动作中，前手分出的方向是（ ）。",
+      "options": [
+        "向侧后方",
+        "向前下方",
+        "向前上方",
+        "向前方"
+      ],
+      "answer": [
+        "C"
+      ],
+      "answer_texts": [
+        "向前上方"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0007",
+      "type": "single",
+      "question": "十二式简化太极拳“转身搬拦锤”中，搬拳的方向是（ ）。",
+      "options": [
+        "向前",
+        "向左",
+        "向右",
+        "向后"
+      ],
+      "answer": [
+        "A"
+      ],
+      "answer_texts": [
+        "向前"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0008",
+      "type": "single",
+      "question": "十二式简化太极拳“十字手”定势时，两手交叉于（ ）。",
+      "options": [
+        "腹前",
+        "额前",
+        "胸前",
+        "头顶"
+      ],
+      "answer": [
+        "C"
+      ],
+      "answer_texts": [
+        "胸前"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0009",
+      "type": "single",
+      "question": "运动前的营养安排合理的是？",
+      "options": [
+        "运动前大量饮用含糖碳酸饮料",
+        "运动前1-2小时适量进食易消化的碳水类食物，避免过饱",
+        "运动前立刻吃大量油炸食品补充能量",
+        "空腹进行长时间高强度运动"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "运动前1-2小时适量进食易消化的碳水类食物，避免过饱"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0010",
+      "type": "single",
+      "question": "学校体育锻炼对学生心理的积极影响是？",
+      "options": [
+        "加重焦虑情绪",
+        "降低人际交往能力",
+        "使人更容易产生疲劳感",
+        "帮助缓解压力、改善情绪状态、提升意志品质"
+      ],
+      "answer": [
+        "D"
+      ],
+      "answer_texts": [
+        "帮助缓解压力、改善情绪状态、提升意志品质"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0011",
+      "type": "single",
+      "question": "十二式简化太极拳“提膝拗步”中，提膝的腿应（ ）。",
+      "options": [
+        "脚尖下垂",
+        "脚尖上翘",
+        "脚掌外翻",
+        "脚面绷平"
+      ],
+      "answer": [
+        "A"
+      ],
+      "answer_texts": [
+        "脚尖下垂"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0012",
+      "type": "single",
+      "question": "下列关于学校体育与健康的关系，表述正确的是？",
+      "options": [
+        "只要参加学校体育活动就一定会健康",
+        "学校体育和学生健康没有关联",
+        "学校体育的目标只有增强学生体质，和心理健康无关",
+        "学校体育是促进学生身心健康发展的重要途径"
+      ],
+      "answer": [
+        "D"
+      ],
+      "answer_texts": [
+        "学校体育是促进学生身心健康发展的重要途径"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0013",
+      "type": "single",
+      "question": "十二式简化太极拳起势时，两臂抬起的高度通常是（ ）。",
+      "options": [
+        "与头同高",
+        "与腰同高",
+        "与肩同高",
+        "与胸同高"
+      ],
+      "answer": [
+        "C"
+      ],
+      "answer_texts": [
+        "与肩同高"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0014",
+      "type": "single",
+      "question": "下列营养素中，能够为人体运动提供主要能量来源的是？",
+      "options": [
+        "膳食纤维",
+        "碳水化合物",
+        "矿物质",
+        "维生素"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "碳水化合物"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0015",
+      "type": "single",
+      "question": "十二式简化太极拳“下势独立”中，独立步时支撑腿应（ ）。",
+      "options": [
+        "完全伸直",
+        "外展",
+        "微屈",
+        "深蹲"
+      ],
+      "answer": [
+        "C"
+      ],
+      "answer_texts": [
+        "微屈"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0016",
+      "type": "single",
+      "question": "十二式简化太极拳“揽雀尾”动作中，不包含的技术环节是（ ）。",
+      "options": [
+        "捋",
+        "掤",
+        "挤",
+        "靠"
+      ],
+      "answer": [
+        "D"
+      ],
+      "answer_texts": [
+        "靠"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0017",
+      "type": "single",
+      "question": "十二式简化太极拳“白鹤亮翅”定势时，右手的位置是（ ）。",
+      "options": [
+        "右腰旁",
+        "右额角上方",
+        "右肩前",
+        "右膝前"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "右额角上方"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0018",
+      "type": "single",
+      "question": "下列影响健康的因素中，属于个人生活方式因素的是？",
+      "options": [
+        "居住区域的空气质量",
+        "长期规律作息、坚持运动",
+        "遗传基因",
+        "医疗卫生服务水平"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "长期规律作息、坚持运动"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0019",
+      "type": "single",
+      "question": "根据《国家学生体质健康标准》，大学生体质健康评价的总分值满分为多少？",
+      "options": [
+        "60分",
+        "100分",
+        "150分",
+        "120分"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "100分"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0020",
+      "type": "single",
+      "question": "十二式简化太极拳“手挥琵琶”定势时，两手的相对位置是（ ）。",
+      "options": [
+        "右手在上，左手在下",
+        "两手前后相对",
+        "左手在上，右手在下",
+        "两手左右相对"
+      ],
+      "answer": [
+        "C"
+      ],
+      "answer_texts": [
+        "左手在上，右手在下"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0021",
+      "type": "multiple",
+      "question": "下列属于人体必需营养素的有？",
+      "options": [
+        "蛋白质",
+        "食用色素",
+        "防腐剂",
+        "碳水化合物",
+        "脂肪"
+      ],
+      "answer": [
+        "A",
+        "D",
+        "E"
+      ],
+      "answer_texts": [
+        "蛋白质",
+        "碳水化合物",
+        "脂肪"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0022",
+      "type": "multiple",
+      "question": "下列属于衡量健康的标准的有？",
+      "options": [
+        "心理健康",
+        "无疾病症状",
+        "体型健美匀称",
+        "社会适应良好",
+        "躯体健康"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "answer_texts": [
+        "心理健康",
+        "无疾病症状",
+        "社会适应良好",
+        "躯体健康"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0023",
+      "type": "multiple",
+      "question": "下列属于影响健康的因素的有？",
+      "options": [
+        "生活方式",
+        "个人喜好",
+        "教育水平",
+        "环境因素",
+        "遗传因素"
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer_texts": [
+        "生活方式",
+        "教育水平",
+        "环境因素",
+        "遗传因素"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0024",
+      "type": "multiple",
+      "question": "学校体育与健康的关系体现在哪些方面？",
+      "options": [
+        "二者无关联独立存在",
+        "健康是学校体育的核心目标之一",
+        "健康状况影响学校体育的开展效果",
+        "学校体育可提升学生健康素养",
+        "学校体育是促进健康的重要途径"
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer_texts": [
+        "健康是学校体育的核心目标之一",
+        "健康状况影响学校体育的开展效果",
+        "学校体育可提升学生健康素养",
+        "学校体育是促进健康的重要途径"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0025",
+      "type": "multiple",
+      "question": "运动饮水的卫生要求有？",
+      "options": [
+        "少量多次饮用",
+        "避免一次性大量饮水",
+        "运动后立即大量饮水",
+        "饮用冰水降温",
+        "选择适宜温度的饮用水"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "E"
+      ],
+      "answer_texts": [
+        "少量多次饮用",
+        "避免一次性大量饮水",
+        "选择适宜温度的饮用水"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0026",
+      "type": "multiple",
+      "question": "学校体育对体质的影响体现在哪些方面？",
+      "options": [
+        "改善柔韧性",
+        "增强肌肉力量",
+        "提高学习效率",
+        "培养团队意识",
+        "提升心肺功能"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "E"
+      ],
+      "answer_texts": [
+        "改善柔韧性",
+        "增强肌肉力量",
+        "提升心肺功能"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0027",
+      "type": "multiple",
+      "question": "学校健康教育的目的包含哪些？",
+      "options": [
+        "培养健康技能",
+        "改善校园环境",
+        "提高考试成绩",
+        "传授健康知识",
+        "建立健康行为"
+      ],
+      "answer": [
+        "A",
+        "D",
+        "E"
+      ],
+      "answer_texts": [
+        "培养健康技能",
+        "传授健康知识",
+        "建立健康行为"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0028",
+      "type": "multiple",
+      "question": "下列属于运动处方基本概念相关内容的有？",
+      "options": [
+        "随意制定的运动安排",
+        "针对个人情况制定的健身计划",
+        "是科学健身的指导方案",
+        "包含运动类型、强度等要素",
+        "仅针对竞技运动员制定"
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "针对个人情况制定的健身计划",
+        "是科学健身的指导方案",
+        "包含运动类型、强度等要素"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0029",
+      "type": "multiple",
+      "question": "下列属于大学生体质健康主要测试项目的有？",
+      "options": [
+        "立定跳远",
+        "肺活量",
+        "毕业论文成绩",
+        "50米跑",
+        "计算机等级考试成绩"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "answer_texts": [
+        "立定跳远",
+        "肺活量",
+        "50米跑"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0030",
+      "type": "multiple",
+      "question": "运动前的营养注意事项包括？",
+      "options": [
+        "空腹进行高强度运动",
+        "大量摄入高脂肪食物",
+        "补充充足水分",
+        "避免过饱进食",
+        "补充适量碳水化合物"
+      ],
+      "answer": [
+        "C",
+        "D",
+        "E"
+      ],
+      "answer_texts": [
+        "补充充足水分",
+        "避免过饱进食",
+        "补充适量碳水化合物"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0031",
+      "type": "fill",
+      "question": "学校体育与健康的关系中，学校体育是促进学生____的重要途径之一。",
+      "options": [],
+      "answer": [],
+      "answer_texts": [
+        "身心健康发展"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0032",
+      "type": "fill",
+      "question": "健康的概念通常是指身体、心理和____方面的完好状态，而不仅仅是没有疾病或虚弱。",
+      "options": [],
+      "answer": [],
+      "answer_texts": [
+        "社会适应"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0033",
+      "type": "fill",
+      "question": "衡量健康的标准中，除了身体健康、心理健康，还包括道德健康和____。",
+      "options": [],
+      "answer": [],
+      "answer_texts": [
+        "社会适应"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0034",
+      "type": "fill",
+      "question": "运动前的营养补充应注重适量的碳水化合物和____，为运动提供能量。",
+      "options": [],
+      "answer": [],
+      "answer_texts": [
+        "水分"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0035",
+      "type": "fill",
+      "question": "学校体育对心理的影响有助于缓解学生的____，改善情绪状态。",
+      "options": [],
+      "answer": [],
+      "answer_texts": [
+        "压力"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0036",
+      "type": "fill",
+      "question": "学校健康教育的根本目的是提高学生的____，促进学生全面发展。",
+      "options": [],
+      "answer": [],
+      "answer_texts": [
+        "健康素养"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0037",
+      "type": "fill",
+      "question": "影响健康的因素主要包括生活方式、环境因素、生物遗传因素和____。",
+      "options": [],
+      "answer": [],
+      "answer_texts": [
+        "卫生保健"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0038",
+      "type": "fill",
+      "question": "大学生体质健康评价指标与分值中，主要测试项目包含身高体重、肺活量、50米跑和____等。",
+      "options": [],
+      "answer": [],
+      "answer_texts": [
+        "立定跳远"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0039",
+      "type": "fill",
+      "question": "学校健康教育的重要意义之一是帮助学生建立____的生活方式，预防疾病。",
+      "options": [],
+      "answer": [],
+      "answer_texts": [
+        "健康"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0040",
+      "type": "fill",
+      "question": "学校体育对体质的影响主要体现在增强体能、提高____水平等方面。",
+      "options": [],
+      "answer": [],
+      "answer_texts": [
+        "体质健康"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0041",
+      "type": "judge",
+      "question": "学校体育与健康之间不存在任何关联，该表述是否正确？",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "错"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0042",
+      "type": "judge",
+      "question": "健康仅指身体没有疾病，这种说法是否正确？",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "错"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0043",
+      "type": "judge",
+      "question": "衡量健康的标准仅包含生理指标，该表述是否正确？",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "错"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0044",
+      "type": "judge",
+      "question": "运动后立即大量饮水符合运动饮水的卫生要求，该表述是否正确？",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "错"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0045",
+      "type": "judge",
+      "question": "《国家学生体质健康标准》仅针对中小学生制定，该表述是否正确？",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "错"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0046",
+      "type": "judge",
+      "question": "学校健康教育的唯一目的是提升学生的文化成绩，该表述是否正确？",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "错"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0047",
+      "type": "judge",
+      "question": "遗传因素不属于影响健康的因素范畴，该说法是否正确？",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "错"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0048",
+      "type": "judge",
+      "question": "蛋白质不属于人体所需的营养素，该说法是否正确？",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "错"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0049",
+      "type": "judge",
+      "question": "学校健康教育对促进学生全面发展没有重要意义，该说法是否正确？",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "错"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    },
+    {
+      "id": "ty-0050",
+      "type": "judge",
+      "question": "学校体育对大学生的体质提升没有积极影响，该说法是否正确？",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "错"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-大学体育1网课考试(2026-12)作答存档"
+      ]
+    }
+  ]
+}

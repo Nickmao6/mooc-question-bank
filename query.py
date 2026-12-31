@@ -21,6 +21,7 @@ DATA_DIR = os.path.join(ROOT, 'data')
 FILE_ALIAS = {
     '军事理论': 'military-theory.json', 'jsll': 'military-theory.json',
     '国家安全教育': 'national-security-education.json', 'gja': 'national-security-education.json',
+    '大学体育': 'physical-education.json', 'ty': 'physical-education.json',
 }
 
 
@@ -102,7 +103,7 @@ def print_result(cname, q, given_opts=None):
 
 
 def main():
-    ap = argparse.ArgumentParser(description='军事理论 & 国家安全教育 题库查询')
+    ap = argparse.ArgumentParser(description='军事理论 & 国家安全教育 & 大学体育 题库查询')
     ap.add_argument('keyword', nargs='?', help='题干关键词（支持部分匹配）')
     ap.add_argument('--course', '-c', default=None, help='限定课程：军事理论 / 国家安全教育')
     ap.add_argument('--opts', '-o', default=None, help='当前页面选项，逗号分隔，按页面显示顺序填，如 "A. ..." 或直接文字')
