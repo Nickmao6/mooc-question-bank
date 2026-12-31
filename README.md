@@ -7,9 +7,9 @@
 
 | 课程 | 文件 | 总题数 | 单选 | 多选 | 判断 | 填空 | 实测验证题数 |
 |---|---|---|---|---|---|---|---|
-| 军事理论（同济版等） | `data/military-theory.json` | **1695** | 654 | 490 | 551 | 0 | **85**（含 100 分满分卷全卷） |
-| 国家安全教育 | `data/national-security-education.json` | **2293** | 962 | 641 | 485 | 205 | **83**（含 96 分实测卷判对题及反推题） |
-| 大学体育（大学体育1网课考试） | `data/physical-education.json` | **50** | 20 | 10 | 10 | 10 | 0（作答存档，尚未交卷实测判分） |
+| 军事理论（同济版等） | `data/military-theory.json` | **1802** | 675 | 535 | 592 | 0 | **128** |
+| 国家安全教育 | `data/national-security-education.json` | **2350** | 990 | 654 | 501 | 205 | **138** |
+| 大学体育 | `data/physical-education.json` | **8746** | 765 | 23 | 7948 | 10 | 0 |
 
 ## 数据来源与版权致谢
 
@@ -20,7 +20,8 @@
   - [megumikato0928/megumikato0928.github.io](https://github.com/megumikato0928/megumikato0928.github.io)（685 题带解析）
   - [xiaoyuiiii/junshi-quiz](https://github.com/xiaoyuiiii/junshi-quiz)（270 题）
   - [namdz3882-svg/czk-](https://github.com/namdz3882-svg/czk-)（单选/多选）
-  - 超星军事理论（同济大学版）实测卷：第一次 93 分（79 题判对）+ 重考 **100 分满分全卷**
+  - 超星军事理论（同济大学版）实测卷：93 分卷（判对题）+ **100 分满分卷** + 另一套 74 分实测卷（61 道判对题 + 24 道错题修正核实答案）
+  - B 站公开专栏《军事理论（同济大学）学习通》章节答案笔记（11.1—20.10 与 4.1—10.2 部分，约 200 道同济题库原题解析合并）
 - **国家安全教育**
   - [steveyang137/xigai-768](https://github.com/steveyang137/xigai-768)（768 题带解析）
   - [3255887827-cmd/markgame](https://github.com/3255887827-cmd/markgame)（412 题）
@@ -30,6 +31,8 @@
   - [hwj12345hwj/-](https://github.com/hwj12345hwj/-)（国家安全教育答案 50 题）
   - 超星国家安全教育实测卷：96 分卷中判对的 82 题 + 错题得分反推 1 题（标记 `verified: true`）
 - **大学体育**
+  - [EulerZhao/QuestionBank](https://github.com/EulerZhao/QuestionBank)（创高体育理论考试总题库，优先采用"标准答案"字段，去重后合并 8000+ 道体育基础/运动知识题）
+  - [KevinWang15/fdty](https://github.com/KevinWang15/fdty)（复旦体育理论考试题库，5700+ 道判断题去重合并）
   - 超星《大学体育1》网课考试（2026-2027 第一学期）50 题作答存档（20 单选 + 10 多选 + 10 填空 + 10 判断，含太极拳动作要领、运动健康基础理论题；选择题答案已从服务器回查确认保存）
 
 ## 数据格式

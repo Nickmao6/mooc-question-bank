@@ -3,35 +3,35 @@
   "courses": {
     "军事理论": {
       "file": "military-theory.json",
-      "total": 1695,
+      "total": 1802,
       "by_type": {
-        "single": 654,
-        "multiple": 490,
-        "judge": 551
+        "single": 675,
+        "multiple": 535,
+        "judge": 592
       },
-      "verified": 85,
+      "verified": 128,
       "has_alternative_answer": 10
     },
     "国家安全教育": {
       "file": "national-security-education.json",
-      "total": 2293,
+      "total": 2350,
       "by_type": {
-        "single": 962,
-        "multiple": 641,
-        "judge": 485,
+        "single": 990,
+        "multiple": 654,
+        "judge": 501,
         "fill": 205
       },
-      "verified": 83,
+      "verified": 138,
       "has_alternative_answer": 16
     },
     "大学体育": {
       "file": "physical-education.json",
-      "total": 50,
+      "total": 8746,
       "by_type": {
-        "single": 20,
-        "multiple": 10,
+        "single": 765,
+        "multiple": 23,
         "fill": 10,
-        "judge": 10
+        "judge": 7948
       },
       "verified": 0,
       "has_alternative_answer": 0

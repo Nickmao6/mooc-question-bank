@@ -1,7 +1,7 @@
 {
   "course": "军事理论",
-  "count": 1695,
-  "verified_count": 85,
+  "count": 1802,
+  "verified_count": 128,
   "questions": [
     {
       "id": "jsll-0001",
@@ -159,19 +159,20 @@
       "type": "single",
       "question": "1927年的（）打响了武装反抗国民党反动派的第一枪，揭开了中国共产党独立领导武装斗争和创建革命军队的序幕。",
       "options": [
-        "武昌起义",
         "秋收起义",
-        "南昌起义",
-        "广州起义"
+        "武昌起义",
+        "广州起义",
+        "南昌起义"
       ],
       "answer": [
-        "C"
+        "D"
       ],
       "answer_texts": [
         "南昌起义"
       ],
-      "verified": false,
+      "verified": true,
       "sources": [
+        "chaoxing-军理74分实测卷(判对题)",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -306,19 +307,20 @@
       "type": "single",
       "question": "1949年，毛泽东与朱德发布（），命令全军“奋勇前进，坚决、干净、彻底全部消灭一切敢于抵抗的国民党反动派”。",
       "options": [
-        "《坚决抗日，奋勇杀敌》",
-        "《收复全国的命令》",
+        "《向全国进军的命令》",
         "《打倒国民党反动派》",
-        "《向全国进军的命令》"
+        "《收复全国的命令》",
+        "《坚决抗日，奋勇杀敌》"
       ],
       "answer": [
-        "D"
+        "A"
       ],
       "answer_texts": [
         "《向全国进军的命令》"
       ],
-      "verified": false,
+      "verified": true,
       "sources": [
+        "chaoxing-军理74分实测卷(判对题)",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -342,7 +344,9 @@
       "sources": [
         "chaoxing-100分实测卷",
         "chaoxing-93分卷中答对题",
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "chaoxing-军理74分实测卷(判对题)",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     },
     {
@@ -364,7 +368,8 @@
       "verified": true,
       "sources": [
         "chaoxing-100分实测卷",
-        "chaoxing-93分卷中答对题"
+        "chaoxing-93分卷中答对题",
+        "chaoxing-军理74分实测卷(判对题)"
       ]
     },
     {
@@ -385,7 +390,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     },
     {
@@ -470,7 +476,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "chaoxing-军理74分卷错题修正(结合题库/原文核实)"
       ]
     },
     {
@@ -663,7 +670,8 @@
       "verified": true,
       "sources": [
         "chaoxing-100分实测卷",
-        "chaoxing-93分卷中答对题"
+        "chaoxing-93分卷中答对题",
+        "chaoxing-军理74分实测卷(判对题)"
       ]
     },
     {
@@ -728,7 +736,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     },
     {
@@ -751,7 +760,8 @@
       "sources": [
         "chaoxing-100分实测卷",
         "chaoxing-93分卷中答对题",
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     },
     {
@@ -1713,7 +1723,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "chaoxing-军理74分卷错题修正(结合题库/原文核实)"
       ]
     },
     {
@@ -2101,7 +2112,8 @@
       ],
       "verified": false,
       "sources": [
-        "megumikato0928(685题)"
+        "megumikato0928(685题)",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     },
     {
@@ -2816,10 +2828,10 @@
       "type": "single",
       "question": "习近平主席指出，把（）发展上升为国家战略，是我们长期探索经济建设和国防建设协调发展规律的重大成果，是从国家安全和发展战略全局出发作出的重大决策。",
       "options": [
-        "积极防御",
         "坚持自卫",
+        "不使用核武器",
         "军民融合",
-        "不使用核武器"
+        "积极防御"
       ],
       "answer": [
         "C"
@@ -2827,8 +2839,9 @@
       "answer_texts": [
         "军民融合"
       ],
-      "verified": false,
+      "verified": true,
       "sources": [
+        "chaoxing-军理74分实测卷(判对题)",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -3233,7 +3246,8 @@
       "verified": true,
       "sources": [
         "chaoxing-100分实测卷",
-        "chaoxing-93分卷中答对题"
+        "chaoxing-93分卷中答对题",
+        "chaoxing-军理74分卷错题修正(结合题库/原文核实)"
       ]
     },
     {
@@ -3307,9 +3321,9 @@
       "question": "以下不属于军事技术革命经历的阶段为（）。",
       "options": [
         "军事工业革命",
+        "军事通信革命",
         "军事工程革命",
-        "军事传感革命",
-        "军事通信革命"
+        "军事传感革命"
       ],
       "answer": [
         "A"
@@ -3317,8 +3331,9 @@
       "answer_texts": [
         "军事工业革命"
       ],
-      "verified": false,
+      "verified": true,
       "sources": [
+        "chaoxing-军理74分实测卷(判对题)",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -3716,7 +3731,8 @@
       "sources": [
         "chaoxing-100分实测卷",
         "chaoxing-93分卷中答对题",
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "chaoxing-军理74分卷错题修正(结合题库/原文核实)"
       ]
     },
     {
@@ -3724,19 +3740,20 @@
       "type": "single",
       "question": "以下选项中，不属于自行火炮构成的是（）。",
       "options": [
-        "武器系统",
-        "车辆底盘",
+        "推进系统",
         "防护装甲",
-        "推进系统"
+        "车辆底盘",
+        "武器系统"
       ],
       "answer": [
-        "D"
+        "A"
       ],
       "answer_texts": [
         "推进系统"
       ],
-      "verified": false,
+      "verified": true,
       "sources": [
+        "chaoxing-军理74分实测卷(判对题)",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -3780,7 +3797,8 @@
       "verified": true,
       "sources": [
         "chaoxing-100分实测卷",
-        "chaoxing-93分卷中答对题"
+        "chaoxing-93分卷中答对题",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     },
     {
@@ -4120,7 +4138,8 @@
       "sources": [
         "chaoxing-100分实测卷",
         "chaoxing-93分卷中答对题",
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "chaoxing-军理74分实测卷(判对题)"
       ]
     },
     {
@@ -5231,7 +5250,8 @@
       "verified": true,
       "sources": [
         "chaoxing-100分实测卷",
-        "chaoxing-93分卷中答对题"
+        "chaoxing-93分卷中答对题",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -5318,7 +5338,8 @@
       "sources": [
         "chaoxing-100分实测卷",
         "chaoxing-93分卷中答对题",
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     },
     {
@@ -5341,7 +5362,8 @@
       "sources": [
         "chaoxing-100分实测卷",
         "chaoxing-93分卷中答对题",
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     },
     {
@@ -5425,7 +5447,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     },
     {
@@ -6067,7 +6090,8 @@
       "verified": true,
       "sources": [
         "chaoxing-100分实测卷",
-        "chaoxing-93分卷中答对题"
+        "chaoxing-93分卷中答对题",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     },
     {
@@ -6183,18 +6207,19 @@
       "question": "在信息化战争中，电磁领域和（）占有相当大的比例，甚至成为主导性战争空间。",
       "options": [
         "海洋空间",
-        "陆地空间",
         "网络空间",
+        "陆地空间",
         "天空空间"
       ],
       "answer": [
-        "C"
+        "B"
       ],
       "answer_texts": [
         "网络空间"
       ],
-      "verified": false,
+      "verified": true,
       "sources": [
+        "chaoxing-军理74分实测卷(判对题)",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -6367,7 +6392,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "chaoxing-军理74分卷错题修正(结合题库/原文核实)"
       ]
     },
     {
@@ -6389,7 +6415,8 @@
       "verified": true,
       "sources": [
         "chaoxing-100分实测卷",
-        "chaoxing-93分卷中答对题"
+        "chaoxing-93分卷中答对题",
+        "chaoxing-军理74分实测卷(判对题)"
       ]
     },
     {
@@ -6505,19 +6532,20 @@
       "type": "single",
       "question": "在（），毛泽东的战争指导艺术达到了炉火纯青的程度，不仅发展了运动战理论，而且创造了包括大中城市攻坚战在内的大规模阵地战理论。",
       "options": [
-        "抗日战争时期",
-        "解放战争时期",
         "北伐战争时期",
-        "抗美援朝时期"
+        "抗美援朝时期",
+        "抗日战争时期",
+        "解放战争时期"
       ],
       "answer": [
-        "B"
+        "D"
       ],
       "answer_texts": [
         "解放战争时期"
       ],
-      "verified": false,
+      "verified": true,
       "sources": [
+        "chaoxing-军理74分实测卷(判对题)",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -6583,7 +6611,9 @@
       "sources": [
         "chaoxing-100分实测卷",
         "chaoxing-93分卷中答对题",
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "chaoxing-军理74分实测卷(判对题)",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     },
     {
@@ -6711,7 +6741,8 @@
       "sources": [
         "chaoxing-100分实测卷",
         "chaoxing-93分卷中答对题",
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "chaoxing-军理74分卷错题修正(结合题库/原文核实)"
       ]
     },
     {
@@ -7297,7 +7328,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -7340,7 +7372,8 @@
       "verified": true,
       "sources": [
         "chaoxing-100分实测卷",
-        "chaoxing-93分卷中答对题"
+        "chaoxing-93分卷中答对题",
+        "chaoxing-军理74分实测卷(判对题)"
       ]
     },
     {
@@ -8149,7 +8182,8 @@
       "sources": [
         "chaoxing-100分实测卷",
         "chaoxing-93分卷中答对题",
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "chaoxing-军理74分实测卷(判对题)"
       ]
     },
     {
@@ -9199,7 +9233,9 @@
       "verified": true,
       "sources": [
         "chaoxing-100分实测卷",
-        "chaoxing-93分卷中答对题"
+        "chaoxing-93分卷中答对题",
+        "chaoxing-军理74分实测卷(判对题)",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     },
     {
@@ -9501,7 +9537,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     },
     {
@@ -9629,7 +9666,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "chaoxing-军理74分卷错题修正(结合题库/原文核实)"
       ]
     },
     {
@@ -9929,7 +9967,9 @@
       "verified": true,
       "sources": [
         "chaoxing-100分实测卷",
-        "chaoxing-93分卷中答对题"
+        "chaoxing-93分卷中答对题",
+        "chaoxing-军理74分实测卷(判对题)",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     },
     {
@@ -10864,9 +10904,9 @@
       "type": "single",
       "question": "（）是联结军事技术、军事人员、军事理论的纽带和桥梁，是发挥军队整体效能的“倍增器”。",
       "options": [
+        "军事样态",
         "军事斗争",
         "军事武器装备",
-        "军事样态",
         "军事组织体制"
       ],
       "answer": [
@@ -10875,8 +10915,9 @@
       "answer_texts": [
         "军事组织体制"
       ],
-      "verified": false,
+      "verified": true,
       "sources": [
+        "chaoxing-军理74分实测卷(判对题)",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -11027,7 +11068,8 @@
       "sources": [
         "chaoxing-100分实测卷",
         "chaoxing-93分卷中答对题",
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     },
     {
@@ -11184,10 +11226,10 @@
       "type": "single",
       "question": "（）标志着中国古代军事思想进入到了成熟阶段。",
       "options": [
-        "《兵家史略学》",
+        "《武经七书》",
         "《百战奇略》",
         "《孙子兵法》",
-        "《武经七书》"
+        "《兵家史略学》"
       ],
       "answer": [
         "C"
@@ -11195,9 +11237,11 @@
       "answer_texts": [
         "《孙子兵法》"
       ],
-      "verified": false,
+      "verified": true,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "chaoxing-军理74分实测卷(判对题)",
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -11247,8 +11291,8 @@
       "type": "single",
       "question": "（）步兵战车的越野性能好，生存能力较强，是目前装备的主要车型。",
       "options": [
-        "主战式",
         "特种式",
+        "主战式",
         "履带式",
         "轮式"
       ],
@@ -11258,8 +11302,9 @@
       "answer_texts": [
         "履带式"
       ],
-      "verified": false,
+      "verified": true,
       "sources": [
+        "chaoxing-军理74分实测卷(判对题)",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -11495,7 +11540,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -13085,20 +13131,22 @@
       "type": "single",
       "question": "美国的未来学学者阿尔文·托夫勒将（）称为“一条腿的国家”，它只靠“多之又多的现金”支撑，由于独脚凳出名的坐不稳当，因此今天正在追求平衡的力量。",
       "options": [
-        "德国",
-        "英国",
         "韩国",
-        "日本"
+        "英国",
+        "日本",
+        "德国"
       ],
       "answer": [
-        "D"
+        "C"
       ],
       "answer_texts": [
         "日本"
       ],
-      "verified": false,
+      "verified": true,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "chaoxing-军理74分实测卷(判对题)",
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     },
     {
@@ -13183,7 +13231,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "chaoxing-军理74分卷错题修正(结合题库/原文核实)"
       ]
     },
     {
@@ -13270,7 +13319,8 @@
       "sources": [
         "chaoxing-100分实测卷",
         "chaoxing-93分卷中答对题",
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "chaoxing-军理74分实测卷(判对题)"
       ]
     },
     {
@@ -13465,7 +13515,8 @@
       "verified": true,
       "sources": [
         "chaoxing-100分实测卷",
-        "chaoxing-93分卷中答对题"
+        "chaoxing-93分卷中答对题",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -13507,7 +13558,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     },
     {
@@ -13623,9 +13675,9 @@
       "type": "single",
       "question": "（）重新肯定了毛泽东为代表的正确军事路线，确立了毛泽东在红军和中共中央的领导地位，这是中国革命由挫折走向胜利的一个伟大的历史转折点。",
       "options": [
-        "古田会议",
-        "洛川会议",
         "瓦窑堡会议",
+        "洛川会议",
+        "古田会议",
         "遵义会议"
       ],
       "answer": [
@@ -13634,8 +13686,9 @@
       "answer_texts": [
         "遵义会议"
       ],
-      "verified": false,
+      "verified": true,
       "sources": [
+        "chaoxing-军理74分实测卷(判对题)",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -14068,7 +14121,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     },
     {
@@ -14324,7 +14378,8 @@
       "verified": true,
       "sources": [
         "chaoxing-100分实测卷",
-        "chaoxing-93分卷中答对题"
+        "chaoxing-93分卷中答对题",
+        "chaoxing-军理74分实测卷(判对题)"
       ]
     },
     {
@@ -14351,7 +14406,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -15375,7 +15431,8 @@
       "sources": [
         "chaoxing-100分实测卷",
         "chaoxing-93分卷中答对题",
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -15588,7 +15645,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     },
     {
@@ -15688,7 +15746,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     },
     {
@@ -15746,7 +15805,8 @@
         "chaoxing-100分实测卷",
         "chaoxing-93分卷中答对题",
         "megumikato0928(685题)",
-        "xiaoyuiiii/junshi-quiz(270题)"
+        "xiaoyuiiii/junshi-quiz(270题)",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ],
       "alternative_answers": [
         {
@@ -15795,24 +15855,26 @@
       "type": "multiple",
       "question": "中国人民经过22年的艰苦奋斗，成功推翻了压在中国人民头上的（）三座大山。",
       "options": [
-        "帝国主义",
+        "官僚资本主义",
         "封建主义",
-        "资本主义",
-        "官僚资本主义"
+        "帝国主义",
+        "资本主义"
       ],
       "answer": [
         "A",
         "B",
-        "D"
+        "C"
       ],
       "answer_texts": [
         "官僚资本主义",
         "封建主义",
         "帝国主义"
       ],
-      "verified": false,
+      "verified": true,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "chaoxing-军理74分实测卷(判对题)",
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     },
     {
@@ -16205,7 +16267,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -16368,7 +16431,9 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "chaoxing-军理74分卷错题修正(结合题库/原文核实)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -16394,7 +16459,8 @@
       "verified": true,
       "sources": [
         "chaoxing-100分实测卷",
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -16714,7 +16780,8 @@
       "sources": [
         "chaoxing-100分实测卷",
         "chaoxing-93分卷中答对题",
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     },
     {
@@ -16892,7 +16959,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -16944,7 +17012,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -16953,9 +17022,9 @@
       "question": "人的（）直接决定着武器装备效能的发挥，影响着战争的胜负。",
       "options": [
         "思想觉悟",
-        "战斗意识",
+        "综合素质",
         "牺牲精神",
-        "综合素质"
+        "战斗意识"
       ],
       "answer": [
         "A",
@@ -16965,13 +17034,15 @@
       ],
       "answer_texts": [
         "思想觉悟",
-        "战斗意识",
+        "综合素质",
         "牺牲精神",
-        "综合素质"
+        "战斗意识"
       ],
-      "verified": false,
+      "verified": true,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "chaoxing-军理74分实测卷(判对题)",
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -17212,7 +17283,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -17264,7 +17336,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -17769,7 +17842,8 @@
       "sources": [
         "chaoxing-100分实测卷",
         "chaoxing-93分卷中答对题",
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -18351,7 +18425,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -18686,7 +18761,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -19238,7 +19314,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     },
     {
@@ -19292,7 +19369,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     },
     {
@@ -19879,7 +19957,9 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "chaoxing-军理74分卷错题修正(结合题库/原文核实)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -20188,7 +20268,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     },
     {
@@ -20265,7 +20346,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     },
     {
@@ -20529,7 +20611,8 @@
       "verified": true,
       "sources": [
         "chaoxing-100分实测卷",
-        "chaoxing-93分卷中答对题"
+        "chaoxing-93分卷中答对题",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     },
     {
@@ -20870,7 +20953,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -20895,7 +20979,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -21053,7 +21138,8 @@
       "verified": true,
       "sources": [
         "chaoxing-100分实测卷",
-        "chaoxing-93分卷中答对题"
+        "chaoxing-93分卷中答对题",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -21191,7 +21277,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -21529,7 +21616,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -21581,7 +21669,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -21718,24 +21807,26 @@
       "type": "multiple",
       "question": "当代的新军事革命大大拓展军事活动空间，使战争更加广域化。这些空间主要包括（）。",
       "options": [
-        "信息空间",
-        "外层空间",
         "内层空间",
-        "认知空间"
+        "信息空间",
+        "认知空间",
+        "外层空间"
       ],
       "answer": [
-        "A",
         "B",
+        "C",
         "D"
       ],
       "answer_texts": [
         "信息空间",
-        "外层空间",
-        "认知空间"
+        "认知空间",
+        "外层空间"
       ],
-      "verified": false,
+      "verified": true,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "chaoxing-军理74分实测卷(判对题)",
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -22788,7 +22879,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -22890,7 +22982,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -22937,7 +23030,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -23066,7 +23160,8 @@
       "verified": false,
       "sources": [
         "Littlefish12138/UCAS_Mooc_Helper(425题)",
-        "megumikato0928(685题)"
+        "megumikato0928(685题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -23224,7 +23319,8 @@
       "sources": [
         "chaoxing-100分实测卷",
         "chaoxing-93分卷中答对题",
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     },
     {
@@ -23486,9 +23582,9 @@
       "type": "multiple",
       "question": "服现役的途径有（）。",
       "options": [
-        "每年征兵时报名参军，应征服现役",
-        "考入军事院校，成功入伍",
         "应招为国防生",
+        "考入军事院校，成功入伍",
+        "每年征兵时报名参军，应征服现役",
         "参加学生军训"
       ],
       "answer": [
@@ -23498,11 +23594,12 @@
       ],
       "answer_texts": [
         "应招为国防生",
-        "每年征兵时报名参军，应征服现役",
-        "考入军事院校，成功入伍"
+        "考入军事院校，成功入伍",
+        "每年征兵时报名参军，应征服现役"
       ],
-      "verified": false,
+      "verified": true,
       "sources": [
+        "chaoxing-军理74分实测卷(判对题)",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -23549,7 +23646,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -23626,7 +23724,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -23916,9 +24015,9 @@
       "question": "根据携带武器和战斗使命的不同，潜艇可分为（）。",
       "options": [
         "核动力潜艇",
-        "弹道导弹潜艇",
+        "攻击型潜艇",
         "巡航导弹潜艇",
-        "攻击型潜艇"
+        "弹道导弹潜艇"
       ],
       "answer": [
         "B",
@@ -23926,13 +24025,15 @@
         "D"
       ],
       "answer_texts": [
+        "攻击型潜艇",
         "巡航导弹潜艇",
-        "弹道导弹潜艇",
-        "攻击型潜艇"
+        "弹道导弹潜艇"
       ],
-      "verified": false,
+      "verified": true,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "chaoxing-军理74分实测卷(判对题)",
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -24041,7 +24142,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -24066,7 +24168,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -24229,7 +24332,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -24256,7 +24360,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -24281,7 +24386,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -25192,7 +25298,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -25804,7 +25911,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -25885,7 +25993,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -25933,7 +26042,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -26140,7 +26250,9 @@
       "verified": true,
       "sources": [
         "chaoxing-100分实测卷",
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "chaoxing-军理74分卷错题修正(结合题库/原文核实)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -26321,7 +26433,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -26362,12 +26475,14 @@
         "D"
       ],
       "answer_texts": [
-        "正规化",
-        "现代化"
+        "现代化",
+        "正规化"
       ],
-      "verified": false,
+      "verified": true,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "chaoxing-军理74分实测卷(判对题)",
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -26558,7 +26673,8 @@
       "verified": true,
       "sources": [
         "chaoxing-100分实测卷",
-        "chaoxing-93分卷中答对题"
+        "chaoxing-93分卷中答对题",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -26635,7 +26751,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     },
     {
@@ -26978,7 +27095,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     },
     {
@@ -26995,7 +27113,8 @@
       "verified": true,
       "sources": [
         "chaoxing-100分实测卷",
-        "chaoxing-93分卷中答对题"
+        "chaoxing-93分卷中答对题",
+        "chaoxing-军理74分实测卷(判对题)"
       ]
     },
     {
@@ -27146,7 +27265,10 @@
       "id": "jsll-1165",
       "type": "judge",
       "question": "20世纪60年代以后，多数国家将坦克按照用途分为轻、中、重型坦克。（）",
-      "options": [],
+      "options": [
+        "对",
+        "错"
+      ],
       "answer": [
         "B"
       ],
@@ -27155,6 +27277,7 @@
       ],
       "verified": false,
       "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -27221,7 +27344,8 @@
       "sources": [
         "chaoxing-100分实测卷",
         "chaoxing-93分卷中答对题",
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -27271,7 +27395,8 @@
       "sources": [
         "chaoxing-100分实测卷",
         "chaoxing-93分卷中答对题",
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -27431,7 +27556,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     },
     {
@@ -27527,7 +27653,8 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     },
     {
@@ -27678,15 +27805,19 @@
       "id": "jsll-1198",
       "type": "judge",
       "question": "中国反对美国在联合国提出的攻击南斯拉夫的提案。",
-      "options": [],
+      "options": [
+        "对",
+        "错"
+      ],
       "answer": [
         "A"
       ],
       "answer_texts": [
         "对"
       ],
-      "verified": false,
+      "verified": true,
       "sources": [
+        "chaoxing-军理74分实测卷(判对题)",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -27935,15 +28066,19 @@
       "id": "jsll-1214",
       "type": "judge",
       "question": "中方对南沙部分驻守岛礁的有关建设，是中方主权范围内的事情，合情、合理、合法，不影响也不针对任何国家，无可非议。",
-      "options": [],
+      "options": [
+        "对",
+        "错"
+      ],
       "answer": [
         "A"
       ],
       "answer_texts": [
         "对"
       ],
-      "verified": false,
+      "verified": true,
       "sources": [
+        "chaoxing-军理74分实测卷(判对题)",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -27951,7 +28086,10 @@
       "id": "jsll-1215",
       "type": "judge",
       "question": "为了适应21世纪信息战争的需要，军队的编制体制改革从求大、求重、求全、求高转向质高、量少、合理、足够。（）",
-      "options": [],
+      "options": [
+        "对",
+        "错"
+      ],
       "answer": [
         "A"
       ],
@@ -27960,6 +28098,7 @@
       ],
       "verified": false,
       "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -28368,7 +28507,10 @@
       "id": "jsll-1241",
       "type": "judge",
       "question": "伊拉克战争被视为世界第一场交战双方都广泛实施信息战的战争。（）",
-      "options": [],
+      "options": [
+        "对",
+        "错"
+      ],
       "answer": [
         "B"
       ],
@@ -28377,6 +28519,7 @@
       ],
       "verified": false,
       "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -28656,7 +28799,10 @@
       "id": "jsll-1259",
       "type": "judge",
       "question": "信息化战争是指在信息时代核威慑条件下，交战双方大量装备和使用信息化武器装备的信息化军队，以信息化作战理论为指导，在信息化战争上展开的以夺取制信息权为主要对抗手段的一体化战争。（）",
-      "options": [],
+      "options": [
+        "对",
+        "错"
+      ],
       "answer": [
         "A"
       ],
@@ -28665,6 +28811,7 @@
       ],
       "verified": false,
       "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -28736,7 +28883,10 @@
       "id": "jsll-1264",
       "type": "judge",
       "question": "信息化装备可分为信息化装备基础高技术和信息化装备进阶高技术。（）",
-      "options": [],
+      "options": [
+        "对",
+        "错"
+      ],
       "answer": [
         "B"
       ],
@@ -28745,6 +28895,8 @@
       ],
       "verified": false,
       "sources": [
+        "chaoxing-军理74分卷错题修正(结合题库/原文核实)",
+        "B站-军事理论(同济大学)学习通答案笔记",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -28752,15 +28904,20 @@
       "id": "jsll-1265",
       "type": "judge",
       "question": "信息化装备就是指信息技术含量高、信息起主导作用的，利用电子化、数字化、智能化、网络化、知识化、自动化等信息化技术手段，使所有的装备成为信息化装备。（）",
-      "options": [],
+      "options": [
+        "对",
+        "错"
+      ],
       "answer": [
         "A"
       ],
       "answer_texts": [
         "对"
       ],
-      "verified": false,
+      "verified": true,
       "sources": [
+        "chaoxing-军理74分实测卷(判对题)",
+        "B站-军事理论(同济大学)学习通答案笔记",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -28987,7 +29144,8 @@
       "sources": [
         "chaoxing-100分实测卷",
         "chaoxing-93分卷中答对题",
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -29332,7 +29490,10 @@
       "id": "jsll-1301",
       "type": "judge",
       "question": "十一届三中全会的召开，邓小平新时期的军队建设思想初步形成。（）",
-      "options": [],
+      "options": [
+        "对",
+        "错"
+      ],
       "answer": [
         "A"
       ],
@@ -29341,6 +29502,7 @@
       ],
       "verified": false,
       "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -29359,7 +29521,8 @@
       "sources": [
         "chaoxing-100分实测卷",
         "chaoxing-93分卷中答对题",
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     },
     {
@@ -29446,7 +29609,10 @@
       "id": "jsll-1308",
       "type": "judge",
       "question": "原子弹的杀伤破坏力比氢弹更大。（）",
-      "options": [],
+      "options": [
+        "对",
+        "错"
+      ],
       "answer": [
         "B"
       ],
@@ -29455,6 +29621,7 @@
       ],
       "verified": false,
       "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -29478,7 +29645,10 @@
       "id": "jsll-1310",
       "type": "judge",
       "question": "发展新一代的监视和跟踪系统需要发展机载光学辅助跟踪系统和具有多种探测手段的预警卫星。（）",
-      "options": [],
+      "options": [
+        "对",
+        "错"
+      ],
       "answer": [
         "A"
       ],
@@ -29487,6 +29657,7 @@
       ],
       "verified": false,
       "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -29679,7 +29850,8 @@
       ],
       "verified": true,
       "sources": [
-        "chaoxing-100分实测卷"
+        "chaoxing-100分实测卷",
+        "chaoxing-军理74分卷错题修正(结合题库/原文核实)"
       ]
     },
     {
@@ -30259,7 +30431,8 @@
       "sources": [
         "chaoxing-100分实测卷",
         "chaoxing-93分卷中答对题",
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -30325,7 +30498,8 @@
       "sources": [
         "chaoxing-100分实测卷",
         "chaoxing-93分卷中答对题",
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "chaoxing-军理74分实测卷(判对题)"
       ]
     },
     {
@@ -30700,7 +30874,10 @@
       "id": "jsll-1386",
       "type": "judge",
       "question": "在海湾战争的首次袭击中，电子干扰技术发挥了决定性的作用。（）",
-      "options": [],
+      "options": [
+        "对",
+        "错"
+      ],
       "answer": [
         "A"
       ],
@@ -30709,6 +30886,7 @@
       ],
       "verified": false,
       "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -30716,15 +30894,20 @@
       "id": "jsll-1387",
       "type": "judge",
       "question": "在现代化方面，邓小平军事思想主张建设一支用优良武器装备武装起来，掌握先进军事科学理论和军事技术，具有现代条件下自卫作战能力的现代化军队。（）",
-      "options": [],
+      "options": [
+        "对",
+        "错"
+      ],
       "answer": [
         "A"
       ],
       "answer_texts": [
         "对"
       ],
-      "verified": false,
+      "verified": true,
       "sources": [
+        "chaoxing-军理74分实测卷(判对题)",
+        "B站-军事理论(同济大学)学习通答案笔记",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -30829,7 +31012,10 @@
       "id": "jsll-1394",
       "type": "judge",
       "question": "基因武器是指利用基因工程技术研制出的具有杀伤性的新型的生物产品。（）",
-      "options": [],
+      "options": [
+        "对",
+        "错"
+      ],
       "answer": [
         "A"
       ],
@@ -30838,6 +31024,7 @@
       ],
       "verified": false,
       "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -31048,7 +31235,8 @@
       "sources": [
         "chaoxing-100分实测卷",
         "chaoxing-93分卷中答对题",
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -31226,7 +31414,8 @@
       "sources": [
         "chaoxing-100分实测卷",
         "chaoxing-93分卷中答对题",
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     },
     {
@@ -31313,7 +31502,10 @@
       "id": "jsll-1424",
       "type": "judge",
       "question": "巴比伦行动是以色列空军偷袭伊拉克核反应堆的军事行动代号。从军事角度看，这是一次非常成功的偷袭战例。（）",
-      "options": [],
+      "options": [
+        "对",
+        "错"
+      ],
       "answer": [
         "A"
       ],
@@ -31322,6 +31514,7 @@
       ],
       "verified": false,
       "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -31659,7 +31852,8 @@
       "verified": true,
       "sources": [
         "chaoxing-100分实测卷",
-        "chaoxing-93分卷中答对题"
+        "chaoxing-93分卷中答对题",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -31851,14 +32045,18 @@
       ],
       "verified": false,
       "sources": [
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     },
     {
       "id": "jsll-1458",
       "type": "judge",
       "question": "我国在推进新军事变革中，必须有一种危机感和紧迫感，绝不让“大刀长矛”与“洋枪洋炮”的时代差再次出现。（）",
-      "options": [],
+      "options": [
+        "对",
+        "错"
+      ],
       "answer": [
         "A"
       ],
@@ -31867,6 +32065,7 @@
       ],
       "verified": false,
       "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -32157,7 +32356,9 @@
       "verified": true,
       "sources": [
         "chaoxing-100分实测卷",
-        "chaoxing-93分卷中答对题"
+        "chaoxing-93分卷中答对题",
+        "chaoxing-军理74分卷错题修正(结合题库/原文核实)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -32228,7 +32429,10 @@
       "id": "jsll-1481",
       "type": "judge",
       "question": "“战略上藐视敌人，战术上重视敌人”是人民战争战略战术思想的主要内容之一。（）",
-      "options": [],
+      "options": [
+        "对",
+        "错"
+      ],
       "answer": [
         "A"
       ],
@@ -32237,6 +32441,7 @@
       ],
       "verified": false,
       "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -32292,15 +32497,19 @@
       "id": "jsll-1485",
       "type": "judge",
       "question": "战略环境是制定战略的客观基础。",
-      "options": [],
+      "options": [
+        "对",
+        "错"
+      ],
       "answer": [
         "A"
       ],
       "answer_texts": [
         "对"
       ],
-      "verified": false,
+      "verified": true,
       "sources": [
+        "chaoxing-军理74分实测卷(判对题)",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -32628,7 +32837,10 @@
       "id": "jsll-1506",
       "type": "judge",
       "question": "新中国成立后，在毛泽东的亲自主持下，我军实现了由步兵为主的单一陆军向诸军兵种合成军队的转变。（）",
-      "options": [],
+      "options": [
+        "对",
+        "错"
+      ],
       "answer": [
         "A"
       ],
@@ -32637,6 +32849,7 @@
       ],
       "verified": false,
       "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -33028,7 +33241,10 @@
       "id": "jsll-1531",
       "type": "judge",
       "question": "机械化战争是大量运用机械化武器和技术装备及相应作战方法进行的战争。（）",
-      "options": [],
+      "options": [
+        "对",
+        "错"
+      ],
       "answer": [
         "A"
       ],
@@ -33037,6 +33253,7 @@
       ],
       "verified": false,
       "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -33316,7 +33533,10 @@
       "id": "jsll-1549",
       "type": "judge",
       "question": "歼击轰炸机的速度比歼击机更快，且其低空突防性能好，对地攻击火力强。（）",
-      "options": [],
+      "options": [
+        "对",
+        "错"
+      ],
       "answer": [
         "B"
       ],
@@ -33325,6 +33545,7 @@
       ],
       "verified": false,
       "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -33358,7 +33579,8 @@
       "verified": true,
       "sources": [
         "chaoxing-100分实测卷",
-        "chaoxing-93分卷中答对题"
+        "chaoxing-93分卷中答对题",
+        "chaoxing-军理74分实测卷(判对题)"
       ]
     },
     {
@@ -33584,7 +33806,8 @@
       "sources": [
         "chaoxing-100分实测卷",
         "chaoxing-93分卷中答对题",
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -33633,7 +33856,8 @@
       "verified": true,
       "sources": [
         "chaoxing-100分实测卷",
-        "chaoxing-93分卷中答对题"
+        "chaoxing-93分卷中答对题",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -33683,7 +33907,8 @@
       "sources": [
         "chaoxing-100分实测卷",
         "chaoxing-93分卷中答对题",
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -33765,7 +33990,8 @@
       "sources": [
         "chaoxing-100分实测卷",
         "chaoxing-93分卷中答对题",
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -33820,15 +34046,19 @@
       "id": "jsll-1580",
       "type": "judge",
       "question": "清代，沙皇俄国曾侵占了我国150多万平方公里的土地。",
-      "options": [],
+      "options": [
+        "对",
+        "错"
+      ],
       "answer": [
         "A"
       ],
       "answer_texts": [
         "对"
       ],
-      "verified": false,
+      "verified": true,
       "sources": [
+        "chaoxing-军理74分实测卷(判对题)",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -33943,7 +34173,8 @@
       "sources": [
         "chaoxing-100分实测卷",
         "chaoxing-93分卷中答对题",
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "chaoxing-军理74分实测卷(判对题)"
       ]
     },
     {
@@ -34072,7 +34303,8 @@
       "verified": true,
       "sources": [
         "chaoxing-100分实测卷",
-        "chaoxing-93分卷中答对题"
+        "chaoxing-93分卷中答对题",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -34239,7 +34471,10 @@
       "id": "jsll-1606",
       "type": "judge",
       "question": "科索沃战争后，军事专家认为一个计算机化武器时代正在到来。（）",
-      "options": [],
+      "options": [
+        "对",
+        "错"
+      ],
       "answer": [
         "B"
       ],
@@ -34248,6 +34483,7 @@
       ],
       "verified": false,
       "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -34303,7 +34539,10 @@
       "id": "jsll-1610",
       "type": "judge",
       "question": "积极防御，又叫攻势防御，又叫决战防御，是为了反攻和进攻的防御。（）",
-      "options": [],
+      "options": [
+        "对",
+        "错"
+      ],
       "answer": [
         "A"
       ],
@@ -34312,6 +34551,7 @@
       ],
       "verified": false,
       "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -34319,7 +34559,10 @@
       "id": "jsll-1611",
       "type": "judge",
       "question": "空中作战平台是指可装载导弹、航炮、航弹和各种电子设备，能完成空中作战任务的各种航空器，主要包括各种作战飞机和武装直升机。()",
-      "options": [],
+      "options": [
+        "对",
+        "错"
+      ],
       "answer": [
         "A"
       ],
@@ -34328,6 +34571,7 @@
       ],
       "verified": false,
       "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -34697,7 +34941,8 @@
       "verified": true,
       "sources": [
         "chaoxing-100分实测卷",
-        "chaoxing-93分卷中答对题"
+        "chaoxing-93分卷中答对题",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -34715,7 +34960,8 @@
       "sources": [
         "chaoxing-100分实测卷",
         "chaoxing-93分卷中答对题",
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "chaoxing-军理74分实测卷(判对题)"
       ]
     },
     {
@@ -34834,15 +35080,19 @@
       "id": "jsll-1643",
       "type": "judge",
       "question": "“美菲防务合作协定”属于美国军事同盟关系中的双边防务条约。",
-      "options": [],
+      "options": [
+        "对",
+        "错"
+      ],
       "answer": [
         "B"
       ],
       "answer_texts": [
         "错"
       ],
-      "verified": false,
+      "verified": true,
       "sources": [
+        "chaoxing-军理74分实测卷(判对题)",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -34866,7 +35116,10 @@
       "id": "jsll-1645",
       "type": "judge",
       "question": "胡锦涛关于国防和军队建设的重要论述，不仅是继承了毛泽东军事思想、邓小平新时期军队建设思想与江泽民国防和军队建设思想，而且是当代中国马克思军事理论的创新与发展，是新的历史条件下国防和军队建设的思想武器与科学指南。（）",
-      "options": [],
+      "options": [
+        "对",
+        "错"
+      ],
       "answer": [
         "A"
       ],
@@ -34875,6 +35128,7 @@
       ],
       "verified": false,
       "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -34908,7 +35162,9 @@
       "verified": true,
       "sources": [
         "chaoxing-100分实测卷",
-        "chaoxing-93分卷中答对题"
+        "chaoxing-93分卷中答对题",
+        "chaoxing-军理74分实测卷(判对题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -35267,7 +35523,10 @@
       "id": "jsll-1670",
       "type": "judge",
       "question": "近些年来发生的局部战争，如海湾战争、科索沃战争、阿富汗战争、伊拉克战争，这些新的战争实践延缓了新军事革命，阻碍了这场军事变革。（）",
-      "options": [],
+      "options": [
+        "对",
+        "错"
+      ],
       "answer": [
         "B"
       ],
@@ -35276,6 +35535,7 @@
       ],
       "verified": false,
       "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -35379,7 +35639,10 @@
       "id": "jsll-1677",
       "type": "judge",
       "question": "邓小平新时期军队建设思想也是毛泽东建军思想的一个重要组成部分。（）",
-      "options": [],
+      "options": [
+        "对",
+        "错"
+      ],
       "answer": [
         "A"
       ],
@@ -35388,6 +35651,7 @@
       ],
       "verified": false,
       "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -35406,7 +35670,8 @@
       "sources": [
         "chaoxing-100分实测卷",
         "chaoxing-93分卷中答对题",
-        "Littlefish12138/UCAS_Mooc_Helper(425题)"
+        "Littlefish12138/UCAS_Mooc_Helper(425题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
       ]
     },
     {
@@ -35477,7 +35742,10 @@
       "id": "jsll-1683",
       "type": "judge",
       "question": "闪电袭击波兰是机械化战争的代表案例。（）",
-      "options": [],
+      "options": [
+        "对",
+        "错"
+      ],
       "answer": [
         "A"
       ],
@@ -35486,6 +35754,7 @@
       ],
       "verified": false,
       "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记",
         "Littlefish12138/UCAS_Mooc_Helper(425题)"
       ]
     },
@@ -35679,6 +35948,2414 @@
       "verified": false,
       "sources": [
         "megumikato0928(685题)"
+      ]
+    },
+    {
+      "id": "jsll-1696",
+      "type": "single",
+      "question": "（）是中国革命战争的根本指导思想。",
+      "options": [
+        "无产阶级的战争观和方法论",
+        "人民战争的战略战术",
+        "人民军队建设理论",
+        "人民战争思想"
+      ],
+      "answer": [
+        "D"
+      ],
+      "answer_texts": [
+        "人民战争思想"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-军理74分卷错题修正(结合题库/原文核实)"
+      ]
+    },
+    {
+      "id": "jsll-1697",
+      "type": "single",
+      "question": "1954年9月，第一届全国人民代表大会第一次会议通过的宪法规定，中华人民共和国（）统帅全国的武装力量。",
+      "options": [
+        "中国人民解放军总指挥",
+        "中央人民政府人民革命军事委员会",
+        "中华人民共和国中央军事委员会",
+        "主席"
+      ],
+      "answer": [
+        "D"
+      ],
+      "answer_texts": [
+        "主席"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-军理74分卷错题修正(结合题库/原文核实)"
+      ]
+    },
+    {
+      "id": "jsll-1698",
+      "type": "single",
+      "question": "（）现在在世界各地有300多个军事基地。",
+      "options": [
+        "中国",
+        "西班牙",
+        "美国",
+        "俄罗斯"
+      ],
+      "answer": [
+        "C"
+      ],
+      "answer_texts": [
+        "美国"
+      ],
+      "verified": true,
+      "sources": [
+        "chaoxing-军理74分实测卷(判对题)"
+      ]
+    },
+    {
+      "id": "jsll-1699",
+      "type": "single",
+      "question": "（)撰写的《游击战争要决》是毛泽东写作《中国革命战争的战略问题》的素材之一。",
+      "options": [
+        "朱德",
+        "曾中生",
+        "彭德怀",
+        "贺龙"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "曾中生"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-军理74分卷错题修正(结合题库/原文核实)"
+      ]
+    },
+    {
+      "id": "jsll-1700",
+      "type": "single",
+      "question": "1980年，以邓小平为核心的第二代领导集团确立了新的军事战略方针，即以（）为主，以坚守防御为主，不放过有利条件下的运动战和歼灭战。",
+      "options": [
+        "渗透战",
+        "阵地战",
+        "游击战",
+        "突袭战"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "阵地战"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-军理74分卷错题修正(结合题库/原文核实)"
+      ]
+    },
+    {
+      "id": "jsll-1701",
+      "type": "single",
+      "question": "我国从（）开始对高校大学生、高中生进行军训，为国防建设培养了一批能文能武的后备力量。",
+      "options": [
+        "1979",
+        "1985",
+        "1990",
+        "1997"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "1985"
+      ],
+      "verified": true,
+      "sources": [
+        "chaoxing-军理74分实测卷(判对题)"
+      ]
+    },
+    {
+      "id": "jsll-1702",
+      "type": "single",
+      "question": "()的国防，奉行霸权主义，为了维护它本国在世界地区的利益，打着防卫的幌子，对别国干涉、侵略、颠覆、渗透。",
+      "options": [
+        "扩张型",
+        "中立型",
+        "联盟型",
+        "自卫型"
+      ],
+      "answer": [
+        "A"
+      ],
+      "answer_texts": [
+        "扩张型"
+      ],
+      "verified": true,
+      "sources": [
+        "chaoxing-军理74分实测卷(判对题)"
+      ]
+    },
+    {
+      "id": "jsll-1703",
+      "type": "single",
+      "question": "我国的对越自卫反击战于（）年2月17日开始。",
+      "options": [
+        "1980",
+        "1976",
+        "1979",
+        "1975"
+      ],
+      "answer": [
+        "C"
+      ],
+      "answer_texts": [
+        "1979"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-军理74分卷错题修正(结合题库/原文核实)"
+      ]
+    },
+    {
+      "id": "jsll-1704",
+      "type": "single",
+      "question": "（）与人民群众切身利益关系最密切，是人民群众安全感的晴雨表。",
+      "options": [
+        "社会安全",
+        "网络安全",
+        "经济安全",
+        "国土安全"
+      ],
+      "answer": [
+        "A"
+      ],
+      "answer_texts": [
+        "社会安全"
+      ],
+      "verified": true,
+      "sources": [
+        "chaoxing-军理74分实测卷(判对题)",
+        "B站-军事理论(同济大学)学习通4-10章答案"
+      ]
+    },
+    {
+      "id": "jsll-1705",
+      "type": "multiple",
+      "question": "1954年颁布的《宪法》中首次提出了（）的现代化奋斗的目标。",
+      "options": [
+        "科学技术现代化",
+        "工业现代化",
+        "国防现代化",
+        "农业现代化"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "工业现代化",
+        "国防现代化",
+        "农业现代化",
+        "科学技术现代化"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-军理74分卷错题修正(结合题库/原文核实)"
+      ]
+    },
+    {
+      "id": "jsll-1706",
+      "type": "multiple",
+      "question": "面对南海群岛的相关争议问题，我国提出了以下主张（）。",
+      "options": [
+        "共同开发",
+        "搁置争议",
+        "武力进攻",
+        "领土属我"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "answer_texts": [
+        "共同开发",
+        "搁置争议",
+        "领土属我"
+      ],
+      "verified": true,
+      "sources": [
+        "chaoxing-军理74分实测卷(判对题)"
+      ]
+    },
+    {
+      "id": "jsll-1707",
+      "type": "multiple",
+      "question": "与其他光相比，激光的特点有（）。",
+      "options": [
+        "高色温",
+        "高亮度",
+        "高纯度",
+        "高方向"
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "高亮度",
+        "高纯度",
+        "高方向"
+      ],
+      "verified": true,
+      "sources": [
+        "chaoxing-军理74分实测卷(判对题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1708",
+      "type": "multiple",
+      "question": "《孙子兵法》第八篇《九变》篇主要从（）论述作战要根据实际情况灵活多变的原则，提出了有备无患的备战思想。",
+      "options": [
+        "带兵人要克服五个弱点",
+        "随机应变",
+        "有备无患",
+        "认清利害"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "随机应变",
+        "有备无患",
+        "认清利害",
+        "带兵人要克服五个弱点"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-军理74分卷错题修正(结合题库/原文核实)",
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1709",
+      "type": "multiple",
+      "question": "战争形态的构成要素有（）。",
+      "options": [
+        "战场环境",
+        "作战思想",
+        "军队编成",
+        "作战武器"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "战场环境",
+        "作战思想",
+        "军队编成",
+        "作战武器"
+      ],
+      "verified": true,
+      "sources": [
+        "chaoxing-军理74分实测卷(判对题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1710",
+      "type": "judge",
+      "question": "第一次世界大战期间，德军在比利时使用氯气应对英法联军，纵深推进4000米。这是历史上首次大规模使用化学武器。（）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "A"
+      ],
+      "answer_texts": [
+        "对"
+      ],
+      "verified": true,
+      "sources": [
+        "chaoxing-军理74分实测卷(判对题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1711",
+      "type": "judge",
+      "question": "中国人民解放军联勤保障部队受中央军委直属领导。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "A"
+      ],
+      "answer_texts": [
+        "对"
+      ],
+      "verified": true,
+      "sources": [
+        "chaoxing-军理74分实测卷(判对题)"
+      ]
+    },
+    {
+      "id": "jsll-1712",
+      "type": "judge",
+      "question": "瑞士法律规定，每一位瑞士的男青年都必须到军事基地进行训练，对女青年则无此项要求。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "错"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-军理74分卷错题修正(结合题库/原文核实)"
+      ]
+    },
+    {
+      "id": "jsll-1713",
+      "type": "judge",
+      "question": "电子对抗是以一种软杀伤为主要特点的新战法。（）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "A"
+      ],
+      "answer_texts": [
+        "对"
+      ],
+      "verified": true,
+      "sources": [
+        "chaoxing-军理74分实测卷(判对题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1714",
+      "type": "judge",
+      "question": "19世纪末至20世纪初，帝国主义宗主国与殖民地附属国之间的矛盾上升为世界主要矛盾，世界格局显现出欧美日列强多极共存的态势。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "A"
+      ],
+      "answer_texts": [
+        "对"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-军理74分卷错题修正(结合题库/原文核实)"
+      ]
+    },
+    {
+      "id": "jsll-1715",
+      "type": "judge",
+      "question": "我国通过军事改革，构建起了“中央军委-军区-部队”的作战指挥体系。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "错"
+      ],
+      "verified": true,
+      "sources": [
+        "chaoxing-军理74分实测卷(判对题)"
+      ]
+    },
+    {
+      "id": "jsll-1716",
+      "type": "judge",
+      "question": "中国武装力量必须贯彻政治建军的原则。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "A"
+      ],
+      "answer_texts": [
+        "对"
+      ],
+      "verified": true,
+      "sources": [
+        "chaoxing-军理74分实测卷(判对题)"
+      ]
+    },
+    {
+      "id": "jsll-1717",
+      "type": "judge",
+      "question": "随着地面作战平台的发展，坦克的总体结构可能有突破性的变化，出现如外置火炮式、无炮塔式的布置形式。（）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "A"
+      ],
+      "answer_texts": [
+        "对"
+      ],
+      "verified": true,
+      "sources": [
+        "chaoxing-军理74分实测卷(判对题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1718",
+      "type": "judge",
+      "question": "任何个人和组织不得有危害国家的行为，也不得向危害国家安全的个人或组织提供资助。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "A"
+      ],
+      "answer_texts": [
+        "对"
+      ],
+      "verified": true,
+      "sources": [
+        "chaoxing-军理74分实测卷(判对题)",
+        "B站-军事理论(同济大学)学习通4-10章答案"
+      ]
+    },
+    {
+      "id": "jsll-1719",
+      "type": "judge",
+      "question": "两极格局解体到现在，已经形成了美国这一超级大国独霸世界的局面。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "错"
+      ],
+      "verified": true,
+      "sources": [
+        "chaoxing-军理74分实测卷(判对题)"
+      ]
+    },
+    {
+      "id": "jsll-1720",
+      "type": "judge",
+      "question": "1978年改革开放时提出了建设中国“四个现代化”的奋斗目标。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "错"
+      ],
+      "verified": true,
+      "sources": [
+        "chaoxing-军理74分实测卷(判对题)"
+      ]
+    },
+    {
+      "id": "jsll-1721",
+      "type": "judge",
+      "question": "孙武在《孙子兵法》第九篇《行军》篇提出了用军纪来教育士兵，用道义来统一步调的治军思想。（）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "错"
+      ],
+      "verified": false,
+      "sources": [
+        "chaoxing-军理74分卷错题修正(结合题库/原文核实)",
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1722",
+      "type": "judge",
+      "question": "新概念武器的应用并不会改变传统意义上的进攻和防御，仍以摧毁对方的肉体为最高标准，以抗击敌人的兵力、火力入侵为主。（）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "错"
+      ],
+      "verified": true,
+      "sources": [
+        "chaoxing-军理74分实测卷(判对题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1723",
+      "type": "judge",
+      "question": "遥控制导可以分为指令制导和波束制导两大类。（）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "A"
+      ],
+      "answer_texts": [
+        "对"
+      ],
+      "verified": true,
+      "sources": [
+        "chaoxing-军理74分实测卷(判对题)",
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1724",
+      "type": "single",
+      "question": "（）是中国古代军事著作，该书认为战争的作用是镇压暴乱，制止不义行为。",
+      "options": [
+        "A、《司马法》",
+        "《尉缭子》",
+        "《孙子兵法》",
+        "《吴子兵法》"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "《尉缭子》"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1725",
+      "type": "single",
+      "question": "“无日不治兵，无日不备战。我有虑败之道，而后可以自存”出自（）。",
+      "options": [
+        "A、《兵家史略学》",
+        "《吴子兵法》",
+        "《司马法》",
+        "《孙子兵法》"
+      ],
+      "answer": [
+        "A"
+      ],
+      "answer_texts": [
+        "A、《兵家史略学》"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1726",
+      "type": "judge",
+      "question": "孙武制定的选将标准为智、信、仁、勇、严。（）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "A"
+      ],
+      "answer_texts": [
+        "对"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1727",
+      "type": "judge",
+      "question": "胡散斋认为“兵当先严明纪律，设谋制胜还在其次”。（）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "A"
+      ],
+      "answer_texts": [
+        "对"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1728",
+      "type": "single",
+      "question": "孙武在《孙子兵法》的（）篇提出了“主不可以怒而兴师；将不可以愠而致战”的慎战思想。",
+      "options": [
+        "A、《行军》",
+        "《地形》",
+        "《火攻》",
+        "《军攻》"
+      ],
+      "answer": [
+        "C"
+      ],
+      "answer_texts": [
+        "《火攻》"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1729",
+      "type": "multiple",
+      "question": "《孙子兵法》第六篇《虚实》篇主要论述了“避实而击虚”、“因敌而制胜”，主动灵活地打击敌人的作战指导思想。这就要求（）。",
+      "options": [
+        "A、争取主动，避免被动",
+        "知己知彼，百战百胜",
+        "避强击弱",
+        "随敌而变"
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "A、争取主动，避免被动",
+        "避强击弱",
+        "随敌而变"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1730",
+      "type": "judge",
+      "question": "《孙子兵法》第三篇《谋攻》篇主要论述了战争对经济的依赖关系，并揭示了“知己知彼，百战不殆”的著名军事规律。（）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "错"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1731",
+      "type": "judge",
+      "question": "《孙子兵法》第七篇《军争》篇主要论述军队作战如何争取主动，争取先机的原则和方法。（）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "A"
+      ],
+      "answer_texts": [
+        "对"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1732",
+      "type": "judge",
+      "question": "《孙子兵法》第十一篇《九地》篇主要论述了九种不同地区的用兵原则，并阐述了集中兵力攻击敌人要害等问题。（）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "A"
+      ],
+      "answer_texts": [
+        "对"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1733",
+      "type": "judge",
+      "question": "孙武在第十三篇《用间》篇提出了“先知敌情”不可迷信，而必须从实际出发的辩证唯物主义观点。（）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "错"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1734",
+      "type": "multiple",
+      "question": "中国人民革命战争包括()。",
+      "options": [
+        "A、土地革命战争",
+        "解放战争",
+        "抗日战争",
+        "抗美援朝战争"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "A、土地革命战争",
+        "解放战争",
+        "抗日战争",
+        "抗美援朝战争"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1735",
+      "type": "multiple",
+      "question": "下列选项中，哪些是毛泽东军事思想的特征。（）",
+      "options": [
+        "A、毛泽东军事思想是对马克思主义基本原理与中国革命战争具体实践相结合的产物",
+        "毛泽东军事思想是中国革命战争和军队建设实践经验的总结",
+        "毛泽东军事思想是以毛泽东为代表的党人集体智慧的结晶",
+        "毛泽东军事思想升华了我党第一代领导人集体和全军指战员的智慧"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "A、毛泽东军事思想是对马克思主义基本原理与中国革命战争具体实践相结合的产物",
+        "毛泽东军事思想是中国革命战争和军队建设实践经验的总结",
+        "毛泽东军事思想是以毛泽东为代表的党人集体智慧的结晶",
+        "毛泽东军事思想升华了我党第一代领导人集体和全军指战员的智慧"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1736",
+      "type": "multiple",
+      "question": "人民军队政治工作的三大原则是（）。",
+      "options": [
+        "A、群众路线",
+        "官兵一致",
+        "军民一致",
+        "瓦解敌军"
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "官兵一致",
+        "军民一致",
+        "瓦解敌军"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1737",
+      "type": "judge",
+      "question": "实行灵活机动的战略战术不属于人民战争思想的主要内容。（）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "错"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1738",
+      "type": "judge",
+      "question": "陈毅将军曾讲，“淮海战役的胜利是山东人民用小车推出来的”。（）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "A"
+      ],
+      "answer_texts": [
+        "对"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1739",
+      "type": "multiple",
+      "question": "下列哪些选项体现了毛泽东军事思想是马克思主义军事理论发展进程新的里程碑。（）",
+      "options": [
+        "A、开创了一条农村包围城市、武装夺取政权的革命道路",
+        "创建了一支新型的人民军队",
+        "发展了马克思主义人民战争思想",
+        "创造了适合中国特点的人民战争的战略战术"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "A、开创了一条农村包围城市、武装夺取政权的革命道路",
+        "创建了一支新型的人民军队",
+        "发展了马克思主义人民战争思想",
+        "创造了适合中国特点的人民战争的战略战术"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1740",
+      "type": "judge",
+      "question": "毛泽东军事思想不仅培养了一代代驰骋疆场的将帅，也造就了当今社会一批又一批叱咤商海经略市场的商业巨豪。（）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "A"
+      ],
+      "answer_texts": [
+        "对"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1741",
+      "type": "multiple",
+      "question": "进入19世纪80年代后，邓小平明确提出，要加紧社会主义现代化建设，（）、（）、（）这三大任务，并且指出这三件事的核心是现代化建设。",
+      "options": [
+        "A、改革开放",
+        "争取实现包括台湾在内的祖国统一",
+        "反对霸权主义",
+        "维护世界和平"
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "争取实现包括台湾在内的祖国统一",
+        "反对霸权主义",
+        "维护世界和平"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1742",
+      "type": "multiple",
+      "question": "在市场经济条件下，军队的体制编制与（）等方面，也面临着一些新情况、新问题。",
+      "options": [
+        "A、教育训练",
+        "后勤保障",
+        "战场准备",
+        "兵员补充"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "A、教育训练",
+        "后勤保障",
+        "战场准备",
+        "兵员补充"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1743",
+      "type": "multiple",
+      "question": "江泽民国防和军队建设思想的精髓突出表现在（），在马克思主义军事理论的发展史上具有重要的历史地位。",
+      "options": [
+        "A、解放思想",
+        "实事求是",
+        "开拓创新",
+        "与时俱进"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "A、解放思想",
+        "实事求是",
+        "开拓创新",
+        "与时俱进"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1744",
+      "type": "multiple",
+      "question": "强军思想的指导意义是（）。",
+      "options": [
+        "A、为加快推动国防和军队现代化提供了科学指南",
+        "具有鲜明的时代性",
+        "实现了党的军事指导理论的与时俱进",
+        "显示出巨大的真理力量和实践威力"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "A、为加快推动国防和军队现代化提供了科学指南",
+        "具有鲜明的时代性",
+        "实现了党的军事指导理论的与时俱进",
+        "显示出巨大的真理力量和实践威力"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1745",
+      "type": "multiple",
+      "question": "战争是人类社会集团之间为了一定的政治经济目的而进行的武装斗争。它作为一种特殊的社会历史现象，是用以解决（）之间矛盾的最高斗争形式。",
+      "options": [
+        "A、民族和民族",
+        "国家和国家",
+        "阶级和阶级",
+        "政治集团和政治集团"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "A、民族和民族",
+        "国家和国家",
+        "阶级和阶级",
+        "政治集团和政治集团"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1746",
+      "type": "judge",
+      "question": "“古代部落对部落的战争，已经开始蜕变为在陆上和海上掠夺家畜、奴隶和财宝而不断进行的抢劫，变为一种正常的营生”出自恩格斯。（）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "错"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1747",
+      "type": "judge",
+      "question": "冷兵器时代已进入奴隶社会时期。（）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "A"
+      ],
+      "answer_texts": [
+        "对"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1748",
+      "type": "judge",
+      "question": "在冷兵器时代和热兵器时代之间还可划分出一个冷热兵器混用的时代。不过由于这一时期热兵器占主导地位，所以将该时代纳入热兵器时代。（）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "错"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1749",
+      "type": "judge",
+      "question": "在信息化战争中，陆地战争不再是主战场，其地位变得无足轻重。（）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "错"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1750",
+      "type": "judge",
+      "question": "武器系统的信息化和智能化带来了作战力量的一体化，这也是信息化战争区别于机械化战争的重要标志。（）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "A"
+      ],
+      "answer_texts": [
+        "对"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1751",
+      "type": "multiple",
+      "question": "信息化战争时间缩短的原因是（）。",
+      "options": [
+        "A、战争目的有限",
+        "战争的高消耗",
+        "战争的高效率",
+        "作战样式多样化"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answer_texts": [
+        "A、战争目的有限",
+        "战争的高消耗",
+        "战争的高效率"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1752",
+      "type": "multiple",
+      "question": "信息化战争的精确化体现在（）。",
+      "options": [
+        "A、精确动员",
+        "精确选择",
+        "精确使用",
+        "精确打击"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "A、精确动员",
+        "精确选择",
+        "精确使用",
+        "精确打击"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1753",
+      "type": "judge",
+      "question": "在伊拉克战争，美英联军仅用20余天时间，就实现了推翻萨达姆政权的目的，这是一次现代信息化战争的缩影。（）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "A"
+      ],
+      "answer_texts": [
+        "对"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1754",
+      "type": "multiple",
+      "question": "随着空中作战平台的发展，作战飞机的发展趋势为（）。",
+      "options": [
+        "A、继续向长距起降发展",
+        "广泛采用隐身技术",
+        "大力发展无人机",
+        "进一步提高电子对抗能力"
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "广泛采用隐身技术",
+        "大力发展无人机",
+        "进一步提高电子对抗能力"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1755",
+      "type": "judge",
+      "question": "潜艇的发展趋势是大力发展和采用依赖空气的新型动力装置，提高常规潜艇水下航速和续航力。（）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "错"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1756",
+      "type": "multiple",
+      "question": "预警探测系统要探测的目标有（）。",
+      "options": [
+        "A、外层空间目标，如空间轨道卫星",
+        "大气层内目标，如各种飞机、巡航导弹",
+        "水面和水下目标，如鱼雷",
+        "陆上目标，如坦克"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "A、外层空间目标，如空间轨道卫星",
+        "大气层内目标，如各种飞机、巡航导弹",
+        "水面和水下目标，如鱼雷",
+        "陆上目标，如坦克"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1757",
+      "type": "multiple",
+      "question": "下列选项中属于预警探测系统的有（）。",
+      "options": [
+        "A、星载预警探测系统",
+        "机载预警探测系统",
+        "气球载预警探测系统",
+        "舰载预警探测系统"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "A、星载预警探测系统",
+        "机载预警探测系统",
+        "气球载预警探测系统",
+        "舰载预警探测系统"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1758",
+      "type": "judge",
+      "question": "战略预警系统主要是探测大气层内的空中、水面和水下、陆上纵深的战役战术目标。（）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "错"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1759",
+      "type": "multiple",
+      "question": "导航在现代战争中的作用是（）。",
+      "options": [
+        "A、用于导弹攻击",
+        "导航是综合军事信息系统的重要组成部分",
+        "导航军事应用广泛",
+        "导航系统大量使用在军事试验场"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "A、用于导弹攻击",
+        "导航是综合军事信息系统的重要组成部分",
+        "导航军事应用广泛",
+        "导航系统大量使用在军事试验场"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1760",
+      "type": "multiple",
+      "question": "电子对抗技术的基本手段为（）。",
+      "options": [
+        "A、电子进攻和电子防御",
+        "电子侦察与反侦察",
+        "电子干扰与反干扰",
+        "反辐射摧毁与反摧毁"
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "电子侦察与反侦察",
+        "电子干扰与反干扰",
+        "反辐射摧毁与反摧毁"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1761",
+      "type": "multiple",
+      "question": "有源干扰必须具备的条件为（）。",
+      "options": [
+        "A、干扰方向上对准地方雷达",
+        "在干扰频率上对准地方雷达频率",
+        "有较大的干扰功率",
+        "有良好的干扰样式"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "A、干扰方向上对准地方雷达",
+        "在干扰频率上对准地方雷达频率",
+        "有较大的干扰功率",
+        "有良好的干扰样式"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1762",
+      "type": "multiple",
+      "question": "新概念武器的特点有（）。",
+      "options": [
+        "A、创新的工作原理",
+        "独特的杀伤力",
+        "独特的作战方式",
+        "具有一定的历史阶段性"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "A、创新的工作原理",
+        "独特的杀伤力",
+        "独特的作战方式",
+        "具有一定的历史阶段性"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1763",
+      "type": "judge",
+      "question": "新概念武器与传统武器相比，基本原理、杀伤破坏机理存在本质上的区别，作战方式相似，而且是尚处于研制或者探索之中的一种新型的武器。（）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "错"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1764",
+      "type": "multiple",
+      "question": "激光武器拥有优越的性能，主要包括（）。",
+      "options": [
+        "A、作战消费比高",
+        "反应迅速",
+        "抗干扰",
+        "转移火力快"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "A、作战消费比高",
+        "反应迅速",
+        "抗干扰",
+        "转移火力快"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1765",
+      "type": "multiple",
+      "question": "除了激光武器外，激光在军事应用方面还包括（）。",
+      "options": [
+        "A、激光通信",
+        "激光测距",
+        "激光侦查",
+        "激光预警"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "A、激光通信",
+        "激光测距",
+        "激光侦查",
+        "激光预警"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1766",
+      "type": "judge",
+      "question": "激光武器运用高能量的强激光光束照射，使目标表面上能够产生极高的功率密度、使其受热、燃烧、熔化、雾化或汽化，并且产生震波，从而导致人员伤亡、目标摧毁。（）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "A"
+      ],
+      "answer_texts": [
+        "对"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1767",
+      "type": "multiple",
+      "question": "纳米武器的特点是（）。",
+      "options": [
+        "A、隐身性能不强",
+        "高度智能化",
+        "便于打击要害",
+        "可以大量使用"
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "高度智能化",
+        "便于打击要害",
+        "可以大量使用"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1768",
+      "type": "judge",
+      "question": "纳米技术主要用于制造纳米材料以及超微精细加工。（）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "A"
+      ],
+      "answer_texts": [
+        "对"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1769",
+      "type": "judge",
+      "question": "物质材料的结构组成或者是晶粒结构小于100纳米的材料被称为纳米材料。（）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "错"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1770",
+      "type": "judge",
+      "question": "随着新概念武器的应用，天军、机器人兵团、网络战部队等新型兵种将会出现在未来的战场。（）",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "A"
+      ],
+      "answer_texts": [
+        "对"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1771",
+      "type": "multiple",
+      "question": "按照发射点和目标位置划分，导弹可划分为（）。",
+      "options": [
+        "A、地面",
+        "水面",
+        "水下",
+        "空中"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "A、地面",
+        "水面",
+        "水下",
+        "空中"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通答案笔记"
+      ]
+    },
+    {
+      "id": "jsll-1772",
+      "type": "single",
+      "question": "现阶段全军主要作战部队实行（）体制。",
+      "options": [
+        "军旅团",
+        "军团连",
+        "军旅营",
+        "军旅连"
+      ],
+      "answer": [
+        "C"
+      ],
+      "answer_texts": [
+        "军旅营"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通4-10章答案"
+      ]
+    },
+    {
+      "id": "jsll-1773",
+      "type": "multiple",
+      "question": "我国三位一体的战略核心力量包括（）。",
+      "options": [
+        "海军潜艇战略导弹部队",
+        "空军战略轰炸机部队",
+        "火箭军部队",
+        "特种警察部队"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answer_texts": [
+        "海军潜艇战略导弹部队",
+        "空军战略轰炸机部队",
+        "火箭军部队"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通4-10章答案"
+      ]
+    },
+    {
+      "id": "jsll-1774",
+      "type": "single",
+      "question": "1927年的（）打响了武装反抗国民党反动派的第一枪，揭开了党独立领导武装斗争和创建革命军队的序幕。",
+      "options": [
+        "武昌起义",
+        "秋收起义",
+        "南昌起义",
+        "广州起义"
+      ],
+      "answer": [
+        "C"
+      ],
+      "answer_texts": [
+        "南昌起义"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通4-10章答案"
+      ]
+    },
+    {
+      "id": "jsll-1775",
+      "type": "single",
+      "question": "1937年的（）是全国抗战开始后中国军队取得的第一次大胜利。",
+      "options": [
+        "卢沟桥事变",
+        "平型关大捷攻略网络资讯",
+        "淮海战役",
+        "台儿庄战役"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "平型关大捷攻略网络资讯"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通4-10章答案"
+      ]
+    },
+    {
+      "id": "jsll-1776",
+      "type": "multiple",
+      "question": "1945年，（）联合发表《波茨坦公告》，促令日本无条件投降。",
+      "options": [
+        "德国",
+        "美国",
+        "英国",
+        "中国"
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "美国",
+        "英国",
+        "中国"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通4-10章答案"
+      ]
+    },
+    {
+      "id": "jsll-1777",
+      "type": "judge",
+      "question": "国家的主权、统一、领土完整和安全遭受威胁时，国家主席会依照宪法和有关法律的规定，决定全国总动员或者局部动员。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "错"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通4-10章答案"
+      ]
+    },
+    {
+      "id": "jsll-1778",
+      "type": "judge",
+      "question": "工业动员是指国家为了适应战争的需要，发动和组织人民群众防备敌人空袭，减少空袭损失，消除空袭后果所进行的活动。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "错"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通4-10章答案"
+      ]
+    },
+    {
+      "id": "jsll-1779",
+      "type": "single",
+      "question": "党的十八大以来，创造性地提出了（）的系统思想，成为维护国家安全的纲领和科学指南。",
+      "options": [
+        "强军梦",
+        "三个代表重要思想",
+        "科学发展观",
+        "总体国家安全观"
+      ],
+      "answer": [
+        "D"
+      ],
+      "answer_texts": [
+        "总体国家安全观"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通4-10章答案"
+      ]
+    },
+    {
+      "id": "jsll-1780",
+      "type": "single",
+      "question": "（）是国家安全的宗旨。",
+      "options": [
+        "政治安全",
+        "国家利益至上",
+        "人民安全",
+        "保障文化"
+      ],
+      "answer": [
+        "C"
+      ],
+      "answer_texts": [
+        "人民安全"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通4-10章答案"
+      ]
+    },
+    {
+      "id": "jsll-1781",
+      "type": "multiple",
+      "question": "国家安全的原则有（）。",
+      "options": [
+        "坚持统筹发展和安全两件大事",
+        "坚持人民安全、政治安全、国家利益至上的有机统一",
+        "坚持维护和塑造国家安全",
+        "坚持科学统筹的根本方法"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "坚持统筹发展和安全两件大事",
+        "坚持人民安全、政治安全、国家利益至上的有机统一",
+        "坚持维护和塑造国家安全",
+        "坚持科学统筹的根本方法"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通4-10章答案"
+      ]
+    },
+    {
+      "id": "jsll-1782",
+      "type": "single",
+      "question": "2015年全国人大常委会通过新的国家安全法，将每年4月15日定为（）。",
+      "options": [
+        "人民警察日",
+        "世界和平日",
+        "国家安全日",
+        "全民国家安全教育日"
+      ],
+      "answer": [
+        "D"
+      ],
+      "answer_texts": [
+        "全民国家安全教育日"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通4-10章答案"
+      ]
+    },
+    {
+      "id": "jsll-1783",
+      "type": "single",
+      "question": "（）是指一国人民能够独立自主地选择自己的价值观念、文化制度、独立自主地控制和利用自己的文化资源。",
+      "options": [
+        "政治安全",
+        "文化安全",
+        "军事安全",
+        "科技安全"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "文化安全"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通4-10章答案"
+      ]
+    },
+    {
+      "id": "jsll-1784",
+      "type": "multiple",
+      "question": "当今世界的安全形势是（）。",
+      "options": [
+        "总体紧张，局部缓和",
+        "总体和平，局部战乱",
+        "总体缓和，局部紧张",
+        "总体稳定，局部动荡"
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "总体和平，局部战乱",
+        "总体缓和，局部紧张",
+        "总体稳定，局部动荡"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通4-10章答案"
+      ]
+    },
+    {
+      "id": "jsll-1785",
+      "type": "multiple",
+      "question": "对国家外来威胁的判断的主要依据有（）。",
+      "options": [
+        "他国与本国是否存在利益冲突",
+        "他国是否具有危害本国的能力",
+        "他国是否与本国建交",
+        "他国是否有危害本国的企图。"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "answer_texts": [
+        "他国与本国是否存在利益冲突",
+        "他国是否具有危害本国的能力",
+        "他国是否有危害本国的企图。"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通4-10章答案"
+      ]
+    },
+    {
+      "id": "jsll-1786",
+      "type": "single",
+      "question": "我国与东盟五国存在着（）海域的争议。",
+      "options": [
+        "南海",
+        "太平洋",
+        "印度洋",
+        "东海"
+      ],
+      "answer": [
+        "A"
+      ],
+      "answer_texts": [
+        "南海"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通4-10章答案"
+      ]
+    },
+    {
+      "id": "jsll-1787",
+      "type": "multiple",
+      "question": "中国地缘环境的特殊性所带来的不利影响有（）。",
+      "options": [
+        "边界线长，易遭外敌侵入",
+        "强邻众多，安全压力大",
+        "领土海洋争端多，易发生冲突",
+        "周边热点多，安全面临威胁"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "边界线长，易遭外敌侵入",
+        "强邻众多，安全压力大",
+        "领土海洋争端多，易发生冲突",
+        "周边热点多，安全面临威胁"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通4-10章答案"
+      ]
+    },
+    {
+      "id": "jsll-1788",
+      "type": "multiple",
+      "question": "我国积极推行（）的外交政策。",
+      "options": [
+        "以邻为善、以邻为伴",
+        "睦邻",
+        "安邻",
+        "富邻"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "以邻为善、以邻为伴",
+        "睦邻",
+        "安邻",
+        "富邻"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通4-10章答案"
+      ]
+    },
+    {
+      "id": "jsll-1789",
+      "type": "multiple",
+      "question": "我国通过签订（），以法律的形式明确规定了中俄两国长达4300多公里的边界线的走向。",
+      "options": [
+        "《东段协定》",
+        "《南段协定》",
+        "《北段协定》",
+        "《西段协定》"
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "answer_texts": [
+        "《东段协定》",
+        "《西段协定》"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通4-10章答案"
+      ]
+    },
+    {
+      "id": "jsll-1790",
+      "type": "multiple",
+      "question": "曾就钓鱼岛问题表明了自己的态度，即（）。",
+      "options": [
+        "综合权衡攻略网络资讯",
+        "宜战当战",
+        "合纵连横",
+        "维权并举"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "综合权衡攻略网络资讯",
+        "宜战当战",
+        "合纵连横",
+        "维权并举"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通4-10章答案"
+      ]
+    },
+    {
+      "id": "jsll-1791",
+      "type": "judge",
+      "question": "坚持党领导，坚持社会主义制度，确保党执政安全，是维护政治安全的根本任务。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "A"
+      ],
+      "answer_texts": [
+        "对"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通4-10章答案"
+      ]
+    },
+    {
+      "id": "jsll-1792",
+      "type": "single",
+      "question": "19世纪（）充当欧洲霸主与经济事务主宰，其主要因素是产业革命以后的经济实力超过其他国家。",
+      "options": [
+        "法国",
+        "英国",
+        "西班牙",
+        "德国"
+      ],
+      "answer": [
+        "B"
+      ],
+      "answer_texts": [
+        "英国"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通4-10章答案"
+      ]
+    },
+    {
+      "id": "jsll-1793",
+      "type": "judge",
+      "question": "综合国力的大小，决定国家在国际舞台上享有的地位。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "A"
+      ],
+      "answer_texts": [
+        "对"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通4-10章答案"
+      ]
+    },
+    {
+      "id": "jsll-1794",
+      "type": "multiple",
+      "question": "二战后，美国构建起了以美元为中心的布雷顿森林体系，主要由（）构成，从而形成了战后的国际经济秩序。",
+      "options": [
+        "世界银行",
+        "关贸总协定",
+        "国际贸易组织",
+        "国际货币基金组织"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "answer_texts": [
+        "世界银行",
+        "关贸总协定",
+        "国际货币基金组织"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通4-10章答案"
+      ]
+    },
+    {
+      "id": "jsll-1795",
+      "type": "multiple",
+      "question": "1939年第二次世界大战爆发，（）为反法西斯阵营的主要代表。",
+      "options": [
+        "英国",
+        "美国",
+        "苏联",
+        "中国"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "英国",
+        "美国",
+        "苏联",
+        "中国"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通4-10章答案"
+      ]
+    },
+    {
+      "id": "jsll-1796",
+      "type": "multiple",
+      "question": "世界军事力量的对比中，凸显出以（）为优势的地位。",
+      "options": [
+        "英国",
+        "美国",
+        "俄罗斯",
+        "中国"
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "美国",
+        "俄罗斯",
+        "中国"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通4-10章答案"
+      ]
+    },
+    {
+      "id": "jsll-1797",
+      "type": "multiple",
+      "question": "当前大国关系的特点是（）。",
+      "options": [
+        "保持“总体稳定”",
+        "“逐利竞争”激烈",
+        "服从“单极格局”",
+        "“因时谋势”多变"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "answer_texts": [
+        "保持“总体稳定”",
+        "“逐利竞争”激烈",
+        "“因时谋势”多变"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通4-10章答案"
+      ]
+    },
+    {
+      "id": "jsll-1798",
+      "type": "judge",
+      "question": "美全球战略调整和中国综合国力的增强是引领大国关系新一轮互动的关键。",
+      "options": [
+        "对",
+        "错"
+      ],
+      "answer": [
+        "A"
+      ],
+      "answer_texts": [
+        "对"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通4-10章答案"
+      ]
+    },
+    {
+      "id": "jsll-1799",
+      "type": "multiple",
+      "question": "美国的军事指挥系统由（）组成。",
+      "options": [
+        "联邦调查局",
+        "国家安全委员会",
+        "国防部",
+        "参谋长联席会议"
+      ],
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "国家安全委员会",
+        "国防部",
+        "参谋长联席会议"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通4-10章答案"
+      ]
+    },
+    {
+      "id": "jsll-1800",
+      "type": "multiple",
+      "question": "美国的战略动向有（）。",
+      "options": [
+        "意欲再造美国的战略优势，矛头直指中俄",
+        "“以实力提升”积极扩军备战",
+        "扩大同盟关系，强化联合行动",
+        "抢占新领域，以确保美军持久的战略优势"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "意欲再造美国的战略优势，矛头直指中俄",
+        "“以实力提升”积极扩军备战",
+        "扩大同盟关系，强化联合行动",
+        "抢占新领域，以确保美军持久的战略优势"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通4-10章答案"
+      ]
+    },
+    {
+      "id": "jsll-1801",
+      "type": "multiple",
+      "question": "俄罗斯的领导体制是（）对保障国家安全、国防能力状况、武装力量和其他军队的战斗准备程度、动员准备程度和战斗力负全责。",
+      "options": [
+        "联邦总统",
+        "联邦安全会议攻略网络资讯",
+        "联邦议会",
+        "联邦政府"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "联邦总统",
+        "联邦安全会议攻略网络资讯",
+        "联邦议会",
+        "联邦政府"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通4-10章答案"
+      ]
+    },
+    {
+      "id": "jsll-1802",
+      "type": "multiple",
+      "question": "属于战国时期军事著作的是（）。",
+      "options": [
+        "《孙膑兵法》",
+        "《司马法》",
+        "《吴子》",
+        "《六韬》"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer_texts": [
+        "《孙膑兵法》",
+        "《司马法》",
+        "《吴子》",
+        "《六韬》"
+      ],
+      "verified": false,
+      "sources": [
+        "B站-军事理论(同济大学)学习通4-10章答案"
       ]
     }
   ]
